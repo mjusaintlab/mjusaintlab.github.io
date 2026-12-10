@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import projects from '../data/projects.yaml';
+---
+<Base title="Projects">
+  <PageHead title="Projects" />
+
+  <section class="band">
+    <div class="wrap split">
+      <h2 class="label">Research Projects</h2>
+      <ul class="pubs">
+        {projects.map((p) => (
+          <li>
+            <span class="pub-year">{p.period ?? p.date}</span>
+            <div>
+              <p class="pub-title">{p.title}</p>
+              <p class="pub-meta">{[p.phase, p.agency].filter(Boolean).join(' · ')}</p>
+              {p.desc && <p class="pub-meta">{p.desc}</p>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

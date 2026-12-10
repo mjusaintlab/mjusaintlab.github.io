@@ -1,0 +1,66 @@
+---
+import '@fontsource-variable/space-grotesk';
+import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
+import '../styles/global.css';
+import site from '../data/site.yaml';
+
+const { title, description } = Astro.props;
+const pageTitle = title ? `${title} · ${site.name}` : `${site.name} · ${site.affiliation}`;
+const desc = description ?? site.hero.sub;
+const path = Astro.url.pathname;
+const nav = [
+  { href: '/members/', label: 'Members' },
+  { href: '/publications/', label: 'Publications' },
+  { href: '/projects/', label: 'Projects' },
+  { href: '/contact/', label: 'Contact' },
+];
+---
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={desc} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href={new URL(path, Astro.site)} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/" aria-label={site.name}>
+          {site.logo
+            ? <img src={site.logo} alt={site.name} />
+            : <span class="wordmark"><b>SAINT</b><span>LAB</span></span>}
+        </a>
+        <nav aria-label="Main">
+          {nav.map((n) => (
+            <a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div>
+          {site.logoInverse
+            ? <img class="footer-logo" src={site.logoInverse} alt={site.name} />
+            : <span class="wordmark"><b>SAINT</b><span>LAB</span></span>}
+          <p>{site.fullName}<br />{site.affiliationKo}</p>
+        </div>
+        <div>
+          <p>{site.contact.lab}</p>
+          <p><a href={`mailto:${site.contact.email}`}>{site.contact.email}</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

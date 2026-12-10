@@ -1,0 +1,125 @@
+# 논문 목록. 항목을 추가하면 연도 내림차순으로 자동 정렬됩니다.
+# link: 논문 URL (선택). year가 없으면 맨 위에 표시됩니다.
+
+- title: Journal
+  items:
+    - authors: Seoyun Park, Myoungjun Kim, Yeeun Ma, Dong Ho Kim, Cheolwoo You, and Jin-Hyun Ahn
+      title: "Proactive Communication, Computing, and Caching (P3C): A Novel Method for MEC-Based 360° Mobile VR Video Streaming"
+      venue: IEEE Transactions on Multimedia
+    - authors: Minji Choi, Somin Park, Jin-Hyun Ahn, Dong Ho Kim, and Cheolwoo You
+      title: "ARMC-RL: Adaptive Caching with Reinforcement Learning for Efficient 360° Video Streaming in Edge Networks"
+      venue: IEEE Access
+      year: 2025
+    - authors: Somin Park, Minji Choi, Jin-Hyun Ahn, Dong Ho Kim, and Cheolwoo You
+      title: "AAMS: Application-Aware MCS Selection With Mode Switching for QoE-Driven Large-Scale Media Transmission in 6G Mobile Networks"
+      venue: IEEE Access
+      year: 2025
+    - authors: Jin-Hyun Ahn, Yeeun Ma, Seoyun Park, and Cheolwoo You
+      title: "Federated Active Learning (F-AL): an Efficient Annotation Strategy for Federated Learning"
+      venue: IEEE Access, vol. 12, pp. 39261–39269
+      year: 2024
+    - authors: Jin-Hyun Ahn, Ga-Yeon Kim, Dong Ho Kim, and Cheolwoo You
+      title: Model Compression by Count-Sketch for Over-the-Air Stateless Federated Learning
+      venue: IEEE Internet of Things Journal, vol. 7, no. 1, pp. 21689–21703
+      year: 2024
+    - authors: Youngjoon Lee, Sangwoo Park, Jin-Hyun Ahn, and Joonhyuk Kang
+      title: Accelerated Federated Learning via Greedy Aggregation
+      venue: IEEE Communications Letters, vol. 26, no. 12, pp. 2919–2923
+      year: 2022
+    - authors: Jin-Hyun Ahn, Mehdi Bennis, and Joonhyuk Kang
+      title: Model Compression via Pattern Shared Sparsification in Analog Federated Learning under Communication Constraints
+      venue: IEEE Transactions on Green Communications and Networking, vol. 7, no. 1, pp. 298–312
+      year: 2022
+    - authors: Jin-Hyun Ahn, Wan Choi, and Joonhyuk Kang
+      title: Improved Closed-form Bounds on Interference Distribution and Coverage Probability in Cellular Networks
+      venue: IEEE Transactions on Communications, vol. 69, no. 9, pp. 6281–6295
+      year: 2021
+    - authors: Honggu Kang, Jingon Joung, Jin-Hyun Ahn, and Joonhyuk Kang
+      title: Secrecy-Aware Altitude Optimization for Quasistatic UAV Base Station Without Eavesdropper Location Information
+      venue: IEEE Communications Letters, vol. 23, no. 5, pp. 851–854
+      year: 2019
+    - authors: Jin-Hyun Ahn, Joonhyuk Kang, and Dong-Min Seol
+      title: Positioning Method of Mobile Nodes Supported by Anchors Outside of Walls
+      venue: The Journal of Korean Institute of Communications and Information Sciences, vol. 44, no. 10, pp. 1905–1914
+      year: 2019
+
+- title: International Conference
+  items:
+    - authors: Chanho Park, Jin-Hyun Ahn, and Joonhyuk Kang
+      title: Gradient Compression via Count-Sketch for Analog Federated Learning
+      venue: IEEE MILCOM, San Diego, CA, USA
+      year: 2021
+    - authors: Jin-Hyun Ahn, Osvaldo Simeone, and Joonhyuk Kang
+      title: Cooperative Learning Via Federated Distillation Over Fading Channels
+      venue: IEEE ICASSP, Barcelona, Spain
+      year: 2020
+    - authors: Jin-Hyun Ahn, Osvaldo Simeone, and Joonhyuk Kang
+      title: Wireless Federated Distillation for Distributed Edge Learning with Heterogeneous Data
+      venue: IEEE PIMRC, Istanbul, Turkey
+      year: 2019
+    - authors: Wanjik Kim, Jin-Hyun Ahn, Honggu Kang, and Joonhyuk Kang
+      title: Experiment of DOA Estimation Using MIMO SDR at 2.4GHz Frequency Band
+      venue: KICS, pp. 481–482
+      year: 2018
+    - authors: Sanghyuk Kim, Youngsu Jang, Jin-Hyun Ahn, and Joonhyuk Kang
+      title: Subspace-Based Blind Channel Estimation in MIMO Environment
+      venue: KICS, pp. 267–268
+      year: 2018
+    - authors: Jin-Hyun Ahn, Tae-Kyung Sung, JoonGoo Park, Kwang-Eog Lee, and Joonhyuk Kang
+      title: Analysis of Stability and Delay in Random-Access Network Modeled by Poisson Point Process with Queueing Theory
+      venue: IEEE ICSPCS, Gold Coast, QLD, Australia
+      year: 2017
+    - authors: Sangwoo Park, Jin-Hyun Ahn, Seungwon Lee, and Iickho Song
+      title: "Full-Duplex Communication in Cooperative Cognitive Radio Networks: Preliminary Results"
+      venue: IEEE Sarnoff Symposium, Newark, NJ, USA
+      year: 2016
+    - authors: Sangwoo Park, Seungwon Lee, Iickho Song, and Jin-Hyun Ahn
+      title: Effect of Simultaneous Transmit and Receive Antennas on Cooperative Cognitive Radio Networks
+      venue: IEEE MWSCAS, Abu Dhabi, UAE
+      year: 2016
+
+- title: Domestic Conference
+  items:
+    - authors: 박서윤, 마예은, 김명준, 안진현
+      title: "ADWQ: 활성화 분포를 반영한 LLM 가중치 양자화"
+      venue: 한국통신학회 추계종합학술발표회
+      year: 2025
+    - authors: 김명준, 박서윤, 마예은, 안진현
+      title: AdaLoRA의 스코어 함수 변형을 통한 파라미터 효율적 미세조정 성능 향상 연구
+      venue: 한국통신학회 추계종합학술발표회
+      year: 2025
+    - authors: 마예은, 김명준, 박서윤, 안진현
+      title: SVD 기반 LLM 경량화에서 Adaptive LoRA 적용을 통한 성능 분석 연구
+      venue: 한국통신학회 추계종합학술발표회
+      year: 2025
+    - authors: 안진현, 마예은, 박서윤, 유철우
+      title: 연합학습을 위한 액티브 러닝 기법
+      venue: 한국통신학회 동계종합학술발표회
+      year: 2024
+    - authors: 박서윤, 김명준, 유철우, 안진현
+      title: Channel-Aware MEC Optimization for Low-Latency Mobile 360 Video Streaming using Reinforcement Learning
+      venue: 한국방송미디어공학회 추계학술대회
+      year: 2023
+
+- title: Patent
+  items:
+    - authors: Jin-Hyun Ahn and Cheolwoo You
+      title: System and Method of Performing Federated Learning Using Count-Sketch Algorithm
+      venue: Application No. 10-2024-0027055
+      year: 2024
+    - authors: Jin-Hyun Ahn
+      title: System and Method of Performing Federated Learning for Sharing Sparsification Pattern
+      venue: Application No. 10-2023-0087155
+      year: 2023
+    - authors: Joonhyuk Kang, Jin-Hyun Ahn, Dong-Min Seol, Jae-Wook Lim, and Sung-Moon Chung
+      title: Indoor Positioning Apparatus and Method
+      venue: No. 1022363040000
+      year: 2021
+    - authors: Joonhyuk Kang and Jin-Hyun Ahn
+      title: Wireless Edge Learning System with Communication Protocol for Wireless Implementation of Federated Distillation
+      venue: Application No. 10-2021-0035273
+      year: 2021
+    - authors: Minho Park, Joongwon Choi, Kwangeog Lee, Subin Eum, Bongsu Noh, Honggu Kang, Jin-Hyun Ahn, Donggu Kim, Wanjik Kim, and Joonhyuk Kang
+      title: Apparatus and Method for Controlling Performance of Receiver for Sub-Device in MIMO Cognitive Radio Systems
+      venue: No. 1021925640000
+      year: 2020

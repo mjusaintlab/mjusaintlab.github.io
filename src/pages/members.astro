@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import data from '../data/members.yaml';
+
+const prof = data.professor;
+const initials = (name) => name.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
+---
+<Base title="Members">
+  <PageHead title="Members" />
+
+  <section class="band">
+    <div class="wrap split">
+      <h2 class="label">Professor</h2>
+      <div class="prof">
+        <div class="photo photo-lg">
+          {prof.photo ? <img src={prof.photo} alt={prof.name} /> : <span>{initials(prof.name)}</span>}
+        </div>
+        <div>
+          <h3 class="prof-name">{prof.name} <span>{prof.nameKo}</span></h3>
+          <p class="muted">{prof.title}<br />{prof.affiliation}</p>
+          <p>
+            <a href={`mailto:${prof.email}`}>{prof.email}</a>
+            {prof.scholar && <> · <a href={prof.scholar}>Google Scholar</a></>}
+          </p>
+
+          <h4>Research Interests</h4>
+          <ul class="plain">{prof.interests.map((t) => <li>{t}</li>)}</ul>
+
+          <h4>Education</h4>
+          <dl class="timeline">
+            {prof.education.map((e) => (<><dt>{e.period}</dt><dd>{e.text}</dd></>))}
+          </dl>
+
+          <h4>Career</h4>
+          <dl class="timeline">
+            {prof.career.map((e) => (<><dt>{e.period}</dt><dd>{e.text}</dd></>))}
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {data.groups.map((g) => (
+    <section class="band">
+      <div class="wrap split">
+        <h2 class="label">{g.title}</h2>
+        <ul class="people">
+          {g.people.map((p) => (
+            <li>
+              <div class="photo">
+                {p.photo ? <img src={p.photo} alt={p.name} /> : <span>{initials(p.name)}</span>}
+              </div>
+              <h3>{p.link ? <a href={p.link}>{p.name}</a> : p.name}</h3>
+              {p.detail && <p class="muted">{p.detail}</p>}
+              {p.background && <p class="muted">{p.background}</p>}
+              {p.interests && <p>{p.interests}</p>}
+              {p.email && <p><a href={`mailto:${p.email}`}>{p.email}</a></p>}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  ))}
+
+  {data.alumni.map((g) => (
+    <section class="band">
+      <div class="wrap split">
+        <h2 class="label">{g.title}</h2>
+        <ul class="rows">
+          {g.people.map((p) => (
+            <li>
+              <span class="row-name">{p.link ? <a href={p.link}>{p.name}</a> : p.name}</span>
+              <span class="muted">{[p.detail, p.interests].filter(Boolean).join(' · ')}</span>
+              <span>{p.now ?? ''}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  ))}
+</Base>

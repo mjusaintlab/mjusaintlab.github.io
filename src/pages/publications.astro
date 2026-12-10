@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import groups from '../data/publications.yaml';
+
+const sorted = groups.map((g) => ({
+  ...g,
+  items: [...g.items].sort((a, b) => (b.year ?? 9999) - (a.year ?? 9999)),
+}));
+---
+<Base title="Publications">
+  <PageHead title="Publications" />
+
+  {sorted.map((g) => (
+    <section class="band">
+      <div class="wrap split">
+        <h2 class="label">{g.title} <span class="count">{g.items.length}</span></h2>
+        <ul class="pubs">
+          {g.items.map((p) => (
+            <li>
+              <span class="pub-year">{p.year ?? ''}</span>
+              <div>
+                <p class="pub-title">{p.link ? <a href={p.link}>{p.title}</a> : p.title}</p>
+                <p class="pub-meta">{p.authors}</p>
+                <p class="pub-meta"><i>{p.venue}</i></p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  ))}
+</Base>

@@ -1,0 +1,117 @@
+# 구성원. 사람을 추가하려면 해당 그룹의 people 아래에 항목을 하나 더 적으면 됩니다.
+# photo: public/ 아래 경로 (예: /members/hong.jpg). 비워 두면 이니셜이 표시됩니다.
+
+professor:
+  name: Jinhyun Ahn
+  nameKo: 안진현
+  title: Assistant Professor
+  affiliation: Department of Information and Communication Engineering, College of ICT Convergence, Myongji University
+  email: wlsgus3396@mju.ac.kr
+  photo: ""
+  scholar: ""
+  interests:
+    - Probability theory
+    - Communication theory
+    - Machine learning, with a focus on federated learning
+  education:
+    - period: Mar. 2016 – Aug. 2020
+      text: Ph.D. in Electrical Engineering, KAIST. Advisor Prof. Joonhyuk Kang
+    - period: Sep. 2013 – Feb. 2016
+      text: M.S. in Mathematical Science, KAIST. Advisor Prof. Joonhyuk Kang
+    - period: Feb. 2009 – Aug. 2013
+      text: B.S. in Mathematical Science, KAIST
+  career:
+    - period: Sep. 2022 – present
+      text: Assistant Professor, Department of Information and Communication Engineering, Myongji University
+    - period: Oct. 2021 – Aug. 2022
+      text: Postdoctoral Research Associate, Department of Radiology, Harvard Medical School
+    - period: Sep. 2020 – Sep. 2021
+      text: Postdoctoral Research Associate, School of Electrical Engineering, KAIST
+    - period: Dec. 2018 – Sep. 2019
+      text: Visiting Scholar, Department of Engineering, King's College London (with Prof. Osvaldo Simeone)
+
+groups:
+  - title: M.S. Students
+    people:
+      - name: Myoungjun Kim
+        detail: M.S. course, from Mar. 2025
+        background: B.S. Computer Engineering, Myongji University
+        interests: NLP, Model Compression
+        email: tjmjtjmj2237@mju.ac.kr
+        link: https://myoungjun-kim.notion.site
+        photo: ""
+      - name: Yoonji Kim
+        detail: M.S. course, from Mar. 2026
+        background: B.S. Information and Communication Engineering, Myongji University
+        interests: Model Compression, Federated Learning, Split Learning
+        email: yoonji0821@mju.ac.kr
+        photo: ""
+      - name: Junwoo Bae
+        detail: M.S. course, from Mar. 2026
+        background: B.S. Information and Communication Engineering, Myongji University
+        interests: Federated Learning, Split Learning
+        email: ag660340@naver.com
+        photo: ""
+
+  - title: Undergraduate Interns
+    people:
+      - name: Sieun Park
+        background: Information and Communication Engineering, Myongji University
+        interests: AI/ML
+        email: plscew@mju.ac.kr
+        photo: ""
+      - name: Sangmin Jeong
+        background: Information and Communication Engineering, Myongji University
+        interests: VLM, Federated Learning
+        email: jsmm0604@naver.com
+        photo: ""
+      - name: Jiwon Park
+        background: Information and Communication Engineering, Myongji University
+        interests: AI/ML, LLM
+        email: jzg1p5@gmail.com
+        photo: ""
+      - name: Serin Yoo
+        background: Information and Communication Engineering, Myongji University
+        interests: Computer Vision
+        email: wse950@mju.ac.kr
+        photo: ""
+      - name: Doyeong Lee
+        background: Information and Communication Engineering, Myongji University
+        interests: LLM, VLM, Model Compression
+        email: dopal0426@gmail.com
+        photo: ""
+
+# 졸업생과 과거 구성원. 표 형태로 간단히 표시됩니다.
+alumni:
+  - title: M.S. Alumni
+    people:
+      - name: Seoyun Park
+        detail: M.S., Mar. 2024 – Feb. 2026
+        interests: NLP, Model Compression
+        link: https://seoyunpark.notion.site
+      - name: Yeeun Ma
+        detail: M.S., Mar. 2024 – Feb. 2026
+        interests: Federated Learning, NLP, Model Compression
+  - title: Past Undergraduate Interns
+    people:
+      - name: Yushin Lee
+        interests: Federated Learning, Model Compression
+      - name: Subhin Choe
+        interests: Computer Vision
+      - name: Dongju Seo
+        interests: Autonomous Driving, Computer Vision
+        now: M.S. program, Chung-Ang University
+        link: https://equinox-decimal-c26.notion.site
+      - name: Minseok Choi
+        interests: AI/ML
+      - name: Yuhyun Lee
+        interests: Wearable Technology, Wearable Robot, AI/ML-SFL
+        now: Integrated Ph.D. program, Korea University
+        link: https://github.com/blueion0612
+      - name: Hyomin Choi
+        interests: Federated Learning, Deep Learning
+      - name: Sangjin Jeon
+        interests: Sensor AI
+      - name: Gayeon Kim
+      - name: Seoyeon Shin
+      - name: Seongyeob Ha

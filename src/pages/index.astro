@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.yaml';
+import pubs from '../data/publications.yaml';
+
+const media = site.hero.media;
+const isVideo = /\.(mp4|webm)$/i.test(media);
+
+const recent = pubs
+  .filter((g) => g.title !== 'Patent')
+  .flatMap((g) => g.items.map((p) => ({ ...p, kind: g.title })))
+  .sort((a, b) => (b.year ?? 9999) - (a.year ?? 9999))
+  .slice(0, 5);
+---
+<Base>
+  <section class="hero">
+    {media && isVideo && (
+      <video class="hero-media" src={media} poster={site.hero.poster || undefined} autoplay muted loop playsinline></video>
+    )}
+    {media && !isVideo && <img class="hero-media" src={media} alt="" />}
+    <div class="hero-shade"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">{site.hero.eyebrow}</p>
+      <h1>{site.hero.headline}</h1>
+      <p class="hero-sub">{site.hero.sub}</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap split">
+      <h2 class="label">About</h2>
+      <div>
+        <p class="lead">{site.about}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap split">
+      <h2 class="label">Research</h2>
+      <ol class="areas">
+        {site.research.map((r, i) => (
+          <li>
+            <span class="num">{String(i + 1).padStart(2, '0')}</span>
+            <span class="area-en">{r.en}</span>
+            <span class="area-ko">{r.ko}</span>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap split">
+      <h2 class="label">Recent Publications</h2>
+      <div>
+        <ul class="pubs">
+          {recent.map((p) => (
+            <li>
+              <span class="pub-year">{p.year ?? ''}</span>
+              <div>
+                <p class="pub-title">{p.link ? <a href={p.link}>{p.title}</a> : p.title}</p>
+                <p class="pub-meta">{p.authors}</p>
+                <p class="pub-meta"><i>{p.venue}</i></p>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <a class="more" href="/publications/">All publications →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-dark">
+    <div class="wrap split">
+      <h2 class="label">Join Us</h2>
+      <div>
+        <p class="lead">{site.recruit.body}</p>
+        <a class="more" href="/contact/">Contact →</a>
+      </div>
+    </div>
+  </section>
+</Base>

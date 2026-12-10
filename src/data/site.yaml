@@ -1,0 +1,46 @@
+# 사이트 전역 설정. 이 파일만 고치면 헤더, 히어로, 푸터, Contact가 함께 바뀝니다.
+
+name: SAINT LAB
+fullName: Superior Artificial Intelligence and Theory Lab
+affiliation: Myongji University
+affiliationKo: 명지대학교 정보통신공학과
+
+# 로고 이미지. public/ 아래 경로를 적으면 헤더의 글자 로고 대신 표시됩니다. 예: /logo.svg
+logo: ""
+# 어두운 배경(푸터)용 반전 로고. 비워 두면 글자 로고를 씁니다.
+logoInverse: ""
+
+hero:
+  # 배경 영상 또는 GIF. public/ 아래 경로. 예: /hero.mp4, /hero.gif. 비워 두면 단색 배경입니다.
+  media: ""
+  # 영상이 뜨기 전 보이는 정지 이미지 (선택). 예: /hero-poster.jpg
+  poster: ""
+  eyebrow: Myongji University
+  headline: Superior Artificial Intelligence and Theory
+  sub: 명지대학교 정보통신공학과 SAINT Lab은 머신러닝의 이론과 방법을 연구합니다.
+
+about: >-
+  SAINT Lab(Superior Artificial Intelligence and Theory Lab)은 명지대학교 정보통신공학과
+  안진현 교수 연구실입니다. 머신러닝 분야에서 아래 주제를 연구하고 있습니다.
+
+research:
+  - en: Natural Language Processing
+    ko: 자연어 처리
+  - en: Model Compression
+    ko: 모델 경량화
+  - en: Federated Learning
+    ko: 연합 학습
+  - en: Reinforcement Learning
+    ko: 강화 학습
+  - en: Active Learning
+    ko: 능동 학습
+
+recruit:
+  title: 학부연구생 모집
+  body: 인공지능에 관심 있는 3학년, 4학년 학부연구생을 모집합니다.
+
+contact:
+  email: wlsgus3396@mju.ac.kr
+  lab: 경기도 용인시 처인구 명지로 116 제5공학관 5515 (우편번호 17058)
+  office: 경기도 용인시 처인구 명지로 116 제5공학관 5522 (우편번호 17058)
+  mapQuery: 명지대학교 자연캠퍼스 제5공학관
