@@ -1,11 +1,21 @@
-# 연구 과제. agency(지원 기관), period(기간), desc(설명)는 선택 항목입니다.
+# 연구 과제. status는 Ongoing 또는 Completed.
 
-- title: 연합학습을 위한 학습 데이터 전처리 및 연속학습 연구
-  phase: 3-2차년도
-  date: 2024-03
-- title: 스트리밍 3차원 디지털미디어 서비스 기술
-  phase: 3-2차년도
-  date: 2024-01
-- title: 연합학습을 위한 학습 데이터 전처리 및 연속학습 연구
-  phase: 3-1차년도
-  date: 2023-03
+- status: Ongoing
+  title: Implementation of collaborative hybrid AI based on language model and development of source technology for inference and learning considering wireless network
+  agency: National Research Foundation of Korea (Ministry of Science and ICT)
+  period: 2026.03 – 2031.02
+
+- status: Completed
+  title: Research on Learning Data Preprocessing and Continual Learning for Federated Learning
+  agency: National Research Foundation of Korea (Ministry of Science and ICT)
+  period: 2023.03 – 2026.02
+
+- status: Completed
+  title: Streaming 3D Digital Media Service Technology
+  agency: Institute for Information & communications Technology Planning & evaluation (Ministry of Science and ICT)
+  period: 2023.04 – 2025.12
+
+- status: Completed
+  title: Hyper-Connected Communication and Computing Convergence Research Center
+  agency: Institute for Information & communications Technology Planning & evaluation (Ministry of Science and ICT)
+  period: 2020.07 – 2027.12

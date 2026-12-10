@@ -8,16 +8,20 @@ professor:
   affiliation: Department of Information and Communication Engineering, College of ICT Convergence, Myongji University
   email: wlsgus3396@mju.ac.kr
   photo: ""
-  scholar: ""
+  scholar: https://scholar.google.com/citations?user=yTqNBicAAAAJ
   interests:
-    - Probability theory
-    - Communication theory
-    - Machine learning, with a focus on federated learning
+    - Distributed computing, federated learning
+    - Model compression, PEFT
+    - Statistical machine learning
+    - VLM / VLA
+    - Active learning
+    - Noise-robust machine learning
+    - Applications of AI in communication, medicine and high-volume video
   education:
     - period: Mar. 2016 – Aug. 2020
       text: Ph.D. in Electrical Engineering, KAIST. Advisor Prof. Joonhyuk Kang
     - period: Sep. 2013 – Feb. 2016
-      text: M.S. in Mathematical Science, KAIST. Advisor Prof. Joonhyuk Kang
+      text: M.S. in Mathematical Science, KAIST. Advisor Prof. Ganguk Hwang
     - period: Feb. 2009 – Aug. 2013
       text: B.S. in Mathematical Science, KAIST
   career:
@@ -26,7 +30,7 @@ professor:
     - period: Sep. 2022 – Aug. 2026
       text: Assistant Professor, Department of Information and Communication Engineering, Myongji University
     - period: Oct. 2021 – Aug. 2022
-      text: Postdoctoral Research Associate, Department of Radiology, Harvard Medical School
+      text: Postdoctoral Research Associate, Department of Radiology, Harvard Medical School (with Prof. Quanzheng Li)
     - period: Sep. 2020 – Sep. 2021
       text: Postdoctoral Research Associate, School of Electrical Engineering, KAIST
     - period: Dec. 2018 – Sep. 2019

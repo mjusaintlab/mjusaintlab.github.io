@@ -3,17 +3,21 @@
 
 - title: Journal
   items:
+    - authors: Jiyun Shin, Junwoo Bae, Honggu Kang, Seongah Jeong, and Jin-Hyun Ahn
+      title: "FedSplitX: Federated Split Learning for Computationally-Constrained Heterogeneous Clients"
+      venue: Neurocomputing, vol. 702, 134671
+      year: 2026
     - authors: Seoyun Park, Myoungjun Kim, Yeeun Ma, Dong Ho Kim, Cheolwoo You, and Jin-Hyun Ahn
       title: "Proactive Communication, Computing, and Caching (P3C): A Novel Method for MEC-Based 360° Mobile VR Video Streaming"
-      venue: IEEE Transactions on Multimedia
+      venue: IEEE Transactions on Multimedia, vol. 28, no. 1, pp. 9034–9046
       year: 2026
     - authors: Minji Choi, Somin Park, Jin-Hyun Ahn, Dong Ho Kim, and Cheolwoo You
       title: "ARMC-RL: Adaptive Caching with Reinforcement Learning for Efficient 360° Video Streaming in Edge Networks"
-      venue: IEEE Access
+      venue: IEEE Access, vol. 13, pp. 88030–88046
       year: 2025
     - authors: Somin Park, Minji Choi, Jin-Hyun Ahn, Dong Ho Kim, and Cheolwoo You
       title: "AAMS: Application-Aware MCS Selection With Mode Switching for QoE-Driven Large-Scale Media Transmission in 6G Mobile Networks"
-      venue: IEEE Access
+      venue: IEEE Access, vol. 13, pp. 80540–85558
       year: 2025
     - authors: Jin-Hyun Ahn, Yeeun Ma, Seoyun Park, and Cheolwoo You
       title: "Federated Active Learning (F-AL): an Efficient Annotation Strategy for Federated Learning"
@@ -46,6 +50,14 @@
 
 - title: International Conference
   items:
+    - authors: Seunghun Yu, Jin-Hyun Ahn, and Joonhyuk Kang
+      title: "FedEFC: Federated Learning Using Enhanced Forward Correction Against Noisy Labels"
+      venue: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
+      year: 2026
+    - authors: Jiho Park, Jin-Hyun Ahn, Jiwan Seo, and Joonhyuk Kang
+      title: Occlusion-Aware Vision-Aided Beam Tracking for Multi-User V2I mmWave Networks
+      venue: IEEE International Conference on Communications (ICC)
+      year: 2025
     - authors: Chanho Park, Jin-Hyun Ahn, and Joonhyuk Kang
       title: Gradient Compression via Count-Sketch for Analog Federated Learning
       venue: IEEE MILCOM, San Diego, CA, USA
@@ -104,23 +116,39 @@
 
 - title: Patent
   items:
-    - authors: Jin-Hyun Ahn and Cheolwoo You
-      title: System and Method of Performing Federated Learning Using Count-Sketch Algorithm
-      venue: Application No. 10-2024-0027055
-      year: 2024
     - authors: Jin-Hyun Ahn
       title: System and Method of Performing Federated Learning for Sharing Sparsification Pattern
-      venue: Application No. 10-2023-0087155
-      year: 2023
+      venue: Registration No. 10-3050077 (2026-11-12)
+      year: 2026
+    - authors: Jin-Hyun Ahn, Cheolwoo You, and Yeeun Ma
+      title: Federated Learning System and Method of Labeling Data in the Same
+      venue: Application No. 10-2025-0212497 (2025-12-29)
+      year: 2025
+    - authors: Cheolwoo You, Minji Choi, Somin Park, and Jin-Hyun Ahn
+      title: System and Method for Application-Aware MCS Selection via Mode Switching for QoE-Driven Large-Scale Media Transmission
+      venue: Application No. 10-2025-0144458 (2025-10-02)
+      year: 2025
+    - authors: Jin-Hyun Ahn, Seoyun Park, Myoungjun Kim, and Cheolwoo You
+      title: Virtual Reality Video System for Performing in Parallel Caching, Computing, and Communication and Method Thereof
+      venue: Application No. 10-2025-0025131 (2025-02-26)
+      year: 2025
+    - authors: Cheolwoo You, Minji Choi, Somin Park, and Jin-Hyun Ahn
+      title: Mobile Edge Computing System Using Adaptive Caching Algorithm and Method of the Same
+      venue: PCT/KR2025/002022 (2025-02-12)
+      year: 2025
+    - authors: Jin-Hyun Ahn and Cheolwoo You
+      title: System and Method of Performing Federated Learning Using Count-Sketch Algorithm
+      venue: Application No. 10-2024-0027055 (2024-02-23)
+      year: 2024
     - authors: Joonhyuk Kang, Jin-Hyun Ahn, Dong-Min Seol, Jae-Wook Lim, and Sung-Moon Chung
       title: Indoor Positioning Apparatus and Method
-      venue: No. 1022363040000
+      venue: No. 1022363040000 (2021-03-30)
       year: 2021
     - authors: Joonhyuk Kang and Jin-Hyun Ahn
       title: Wireless Edge Learning System with Communication Protocol for Wireless Implementation of Federated Distillation
-      venue: Application No. 10-2021-0035273
+      venue: Application No. 10-2021-0035273 (2021-03-18)
       year: 2021
     - authors: Minho Park, Joongwon Choi, Kwangeog Lee, Subin Eum, Bongsu Noh, Honggu Kang, Jin-Hyun Ahn, Donggu Kim, Wanjik Kim, and Joonhyuk Kang
       title: Apparatus and Method for Controlling Performance of Receiver for Sub-Device in MIMO Cognitive Radio Systems
-      venue: No. 1021925640000
+      venue: No. 1021925640000 (2020-12-11)
       year: 2020

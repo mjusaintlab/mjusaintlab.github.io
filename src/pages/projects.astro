@@ -2,25 +2,31 @@
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import projects from '../data/projects.yaml';
+
+const groups = ['Ongoing', 'Completed']
+  .map((status) => ({ status, items: projects.filter((p) => p.status === status) }))
+  .filter((g) => g.items.length);
 ---
 <Base title="Projects">
   <PageHead title="Projects" />
 
-  <section class="band">
-    <div class="wrap split">
-      <h2 class="label">Research Projects</h2>
-      <ul class="pubs">
-        {projects.map((p) => (
-          <li>
-            <span class="pub-year">{p.period ?? p.date}</span>
-            <div>
-              <p class="pub-title">{p.title}</p>
-              <p class="pub-meta">{[p.phase, p.agency].filter(Boolean).join(' · ')}</p>
-              {p.desc && <p class="pub-meta">{p.desc}</p>}
-            </div>
-          </li>
-        ))}
-      </ul>
-    </div>
-  </section>
+  {groups.map((g) => (
+    <section class="band">
+      <div class="wrap split">
+        <h2 class="label">{g.status} <span class="count">{g.items.length}</span></h2>
+        <ul class="pubs">
+          {g.items.map((p) => (
+            <li>
+              <span class="pub-year">{p.period.slice(0, 4)}</span>
+              <div>
+                <p class="pub-title">{p.title}</p>
+                <p class="pub-meta">{p.agency}</p>
+                <p class="pub-meta">{p.period}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  ))}
 </Base>
