@@ -9,14 +9,16 @@ const pageTitle = title ? `${title} · ${site.name}` : `${site.name} · ${site.a
 const desc = description ?? site.hero.sub;
 const path = Astro.url.pathname;
 const nav = [
-  { href: '/members/', label: 'Members' },
-  { href: '/publications/', label: 'Publications' },
-  { href: '/projects/', label: 'Projects' },
-  { href: '/contact/', label: 'Contact' },
+  { href: '/', label: 'Home', match: (p) => p === '/' },
+  { href: '/#research', label: 'Research' },
+  { href: '/publications/', label: 'Publications', match: (p) => p.startsWith('/publications') },
+  { href: '/people/', label: 'People', match: (p) => p.startsWith('/people') },
+  { href: '/#news', label: 'News' },
+  { href: '/#join', label: 'Join Us' },
 ];
 ---
 <!doctype html>
-<html lang="ko">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -26,19 +28,19 @@ const nav = [
     <meta property="og:description" content={desc} />
     <meta property="og:type" content="website" />
     <link rel="canonical" href={new URL(path, Astro.site)} />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
   </head>
   <body>
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="brand" href="/" aria-label={site.name}>
-          {site.logo
-            ? <img src={site.logo} alt={site.name} />
-            : <span class="wordmark"><b>SAINT</b><span>LAB</span></span>}
+        <a class="brand" href="/" aria-label={`${site.name} ${site.suffix}`}>
+          {site.logo && <img src={site.logo} alt="" />}
+          <span class="brand-name">{site.name}</span>
+          <span class="brand-suffix">{site.suffix}</span>
         </a>
         <nav aria-label="Main">
           {nav.map((n) => (
-            <a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>
+            <a href={n.href} aria-current={n.match?.(path) ? 'page' : undefined}>{n.label}</a>
           ))}
         </nav>
       </div>
@@ -50,16 +52,8 @@ const nav = [
 
     <footer class="site-footer">
       <div class="wrap footer-inner">
-        <div>
-          {site.logoInverse
-            ? <img class="footer-logo" src={site.logoInverse} alt={site.name} />
-            : <span class="wordmark"><b>SAINT</b><span>LAB</span></span>}
-          <p>{site.fullName}<br />{site.affiliationKo}</p>
-        </div>
-        <div>
-          <p>{site.contact.lab}</p>
-          <p><a href={`mailto:${site.contact.email}`}>{site.contact.email}</a></p>
-        </div>
+        <span>© SAINT Lab, {site.affiliation}. All rights reserved.</span>
+        <span>{site.fullName} · est. {site.established}</span>
       </div>
     </footer>
   </body>

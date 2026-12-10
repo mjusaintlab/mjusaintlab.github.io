@@ -6,6 +6,7 @@
     - authors: Seoyun Park, Myoungjun Kim, Yeeun Ma, Dong Ho Kim, Cheolwoo You, and Jin-Hyun Ahn
       title: "Proactive Communication, Computing, and Caching (P3C): A Novel Method for MEC-Based 360° Mobile VR Video Streaming"
       venue: IEEE Transactions on Multimedia
+      year: 2026
     - authors: Minji Choi, Somin Park, Jin-Hyun Ahn, Dong Ho Kim, and Cheolwoo You
       title: "ARMC-RL: Adaptive Caching with Reinforcement Learning for Efficient 360° Video Streaming in Edge Networks"
       venue: IEEE Access

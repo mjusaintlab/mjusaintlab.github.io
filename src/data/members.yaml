@@ -4,7 +4,7 @@
 professor:
   name: Jinhyun Ahn
   nameKo: 안진현
-  title: Assistant Professor
+  title: Associate Professor
   affiliation: Department of Information and Communication Engineering, College of ICT Convergence, Myongji University
   email: wlsgus3396@mju.ac.kr
   photo: ""
@@ -21,7 +21,9 @@ professor:
     - period: Feb. 2009 – Aug. 2013
       text: B.S. in Mathematical Science, KAIST
   career:
-    - period: Sep. 2022 – present
+    - period: Sep. 2026 – present
+      text: Associate Professor and Chair, Department of Information and Communication Engineering, Myongji University
+    - period: Sep. 2022 – Aug. 2026
       text: Assistant Professor, Department of Information and Communication Engineering, Myongji University
     - period: Oct. 2021 – Aug. 2022
       text: Postdoctoral Research Associate, Department of Radiology, Harvard Medical School

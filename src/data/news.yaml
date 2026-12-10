@@ -1,0 +1,27 @@
+# 소식. 맨 위에 새 항목을 추가하세요.
+# tag: Award, Publication, Lab, Grant 중 하나. **굵게** 표시할 부분은 별표 두 개로 감쌉니다.
+
+- date: "2026.12"
+  tag: Award
+  text: >-
+    Yunji Kim and Sieun Park won the **Bronze Award** at the 2026 IEEE Seoul Section Student Paper Contest.
+- date: "2026.11"
+  tag: Publication
+  text: >-
+    “FedSplitX: Federated split learning for computationally-constrained heterogeneous clients” published in **Neurocomputing**.
+- date: "2026.09"
+  tag: Lab
+  text: >-
+    Prof. Jin-Hyun Ahn was promoted to **Associate Professor** and appointed **Chair of the Department**.
+- date: "2026.04"
+  tag: Publication
+  text: >-
+    “Proactive communication, computing, and caching (P3C): A novel method for MEC-based 360 mobile VR video streaming” published in **IEEE Transactions on Multimedia**.
+- date: "2026.03"
+  tag: Grant
+  text: >-
+    Awarded an NRF **Early-Career Researcher Program (Type B)** grant for “Implementation of collaborative hybrid AI based on language model and development of source technology for inference and learning considering wireless network” (2026.03–2031.02).
+- date: "2026.03"
+  tag: Publication
+  text: >-
+    “FedEFC: Federated learning using enhanced forward correction against noisy labels” presented at **IEEE/CVF WACV 2026**.

@@ -1,46 +1,91 @@
-# 사이트 전역 설정. 이 파일만 고치면 헤더, 히어로, 푸터, Contact가 함께 바뀝니다.
+# 사이트 전역 설정과 홈 화면 문구. 이 파일만 고치면 홈의 글이 바뀝니다.
 
 name: SAINT LAB
-fullName: Superior Artificial Intelligence and Theory Lab
+suffix: "@ MJU"
+fullName: Superior Artificial Intelligence aNd Theory Laboratory
 affiliation: Myongji University
-affiliationKo: 명지대학교 정보통신공학과
+established: 2022
 
-# 로고 이미지. public/ 아래 경로를 적으면 헤더의 글자 로고 대신 표시됩니다. 예: /logo.svg
-logo: ""
-# 어두운 배경(푸터)용 반전 로고. 비워 두면 글자 로고를 씁니다.
-logoInverse: ""
+# 헤더 로고 심벌. public/ 아래 경로.
+logo: /logo.png
 
 hero:
-  # 배경 영상 또는 GIF. public/ 아래 경로. 예: /hero.mp4, /hero.gif. 비워 두면 단색 배경입니다.
+  eyebrow: Superior Artificial Intelligence aNd Theory Laboratory · Myongji University
+  headline: Toward superintelligence through AI × ICT integration
+  sub: >-
+    We study how devices, edge servers and the cloud can sense, learn, communicate and act
+    as one intelligence, grounding every system we build in rigorous theory.
+  # 히어로 배경 영상 또는 GIF (선택). public/ 아래 경로. 예: /hero.mp4. 비우면 남색 단색입니다.
   media: ""
-  # 영상이 뜨기 전 보이는 정지 이미지 (선택). 예: /hero-poster.jpg
-  poster: ""
-  eyebrow: Myongji University
-  headline: Superior Artificial Intelligence and Theory
-  sub: 명지대학교 정보통신공학과 SAINT Lab은 머신러닝의 이론과 방법을 연구합니다.
 
-about: >-
-  SAINT Lab(Superior Artificial Intelligence and Theory Lab)은 명지대학교 정보통신공학과
-  안진현 교수 연구실입니다. 머신러닝 분야에서 아래 주제를 연구하고 있습니다.
+vision:
+  headline: Intelligence is not one giant model. It is many minds, connected.
+  body: >-
+    Human intelligence grew from people linked by language, not from a single genius. We believe
+    the next leap in AI will come the same way: agents that sense the world in real time, share
+    computation and knowledge across device, edge and cloud, and collaborate by communicating.
+    Making that possible is where AI meets communication, networking and computing infrastructure.
+  pipelineLabel: What agents share, as our research grows
+  pipeline:
+    - Models
+    - Features
+    - Meaning (tokens)
+    - Actions
 
+# icon: nodes, chip, signal, eye, antenna, theory 중 하나. dark: true면 남색 카드.
 research:
-  - en: Natural Language Processing
-    ko: 자연어 처리
-  - en: Model Compression
-    ko: 모델 경량화
-  - en: Federated Learning
-    ko: 연합 학습
-  - en: Reinforcement Learning
-    ko: 강화 학습
-  - en: Active Learning
-    ko: 능동 학습
+  - title: Distributed learning
+    icon: nodes
+    body: >-
+      Learning where the data lives. Federated and split learning over real wireless links,
+      built to survive communication bottlenecks, noisy or missing labels and strict privacy budgets.
+  - title: Efficient AI
+    icon: chip
+    body: >-
+      Making large models fit the device and the network. Quantization, pruning and LoRA, and
+      compressing what is sent (updates, features) as carefully as what is stored.
+  - title: Semantic & token communication
+    icon: signal
+    body: >-
+      Sending meaning, not bits. Tokens as the common language of foundation models, and what it
+      takes for meaning to reach every corner of a large network.
+  - title: Vision-language(-action) models
+    icon: eye
+    body: >-
+      VLMs that see and reason, VLAs that act. We work on hallucination, test-time adaptation after
+      deployment, efficient on-device inference, and teams of VLA agents that cooperate by
+      exchanging tokens.
+  - title: AI-native wireless systems
+    icon: antenna
+    body: >-
+      AI inside the network: vision-aided mmWave beam tracking, proactive MEC for 360° VR
+      streaming, edge caching and QoE-driven media delivery for 6G.
+  - title: Theory, always
+    icon: theory
+    dark: true
+    body: >-
+      The “T” in SAINT. Statistical learning theory, stochastic geometry and information geometry
+      give us convergence guarantees, closed-form network analysis and a geometric view of how
+      models learn.
 
-recruit:
-  title: 학부연구생 모집
-  body: 인공지능에 관심 있는 3학년, 4학년 학부연구생을 모집합니다.
+join:
+  headline: Build the networked intelligence of the future with us
+  body: >-
+    We are looking for students who are passionate about machine learning and curious about its
+    foundations, whether your strength is in deep learning, mathematics or wireless communications.
+  steps:
+    - title: Email application
+      body: Send your CV and academic transcript to
+      email: true
+    - title: Interview
+      body: Selected applicants are invited to an online or in-person interview.
 
 contact:
   email: wlsgus3396@mju.ac.kr
-  lab: 경기도 용인시 처인구 명지로 116 제5공학관 5515 (우편번호 17058)
-  office: 경기도 용인시 처인구 명지로 116 제5공학관 5522 (우편번호 17058)
+  building: Engineering Building 5
+  rooms:
+    - room: Room Y5522
+      who: Prof. Jin-Hyun Ahn
+    - room: Room Y5515
+      who: SAINT Lab
   mapQuery: 명지대학교 자연캠퍼스 제5공학관
