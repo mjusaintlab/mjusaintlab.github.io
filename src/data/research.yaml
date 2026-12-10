@@ -1,0 +1,43 @@
+# Research 페이지 항목. 위에서부터 순서대로 표시됩니다.
+# status: Published, Under review, In preparation, Ongoing 중 하나.
+# image: public/ 아래 경로. 슬라이드를 16:9로 내보낸 이미지를 권장합니다.
+
+- id: p3c
+  title: "Proactive Communication, Computing, and Caching (P3C): A Novel Method for MEC-Based 360° Mobile VR Video Streaming"
+  titleKo: Proactive 통신·연산·캐싱을 통한 저지연 360° VR 스트리밍 연구
+  status: Published
+  paper: S. Park, M. Kim, Y. Ma, D. H. Kim, C. You, and J.-H. Ahn, IEEE Transactions on Multimedia, vol. 28, pp. 9034–9046, 2026
+  image: /research/p3c.webp
+
+- id: groupair-vsl
+  title: "Beyond a Single Sum: Group-Wise Over-the-Air Split Learning for Multi-View Edge Intelligence"
+  titleKo: 그룹 단위 AirComp를 통한 Multi-view 분할학습 연구
+  status: In preparation
+  paper: Y. Kim and J.-H. Ahn
+  image: /research/groupair-vsl.webp
+
+- id: coef-sfl
+  title: "CoeF-SFL: Preserving Collaborative Server-Client Learning with Enhanced Communication Efficiency"
+  titleKo: End-to-end 학습을 보존하는 통신 효율적 분할 연합학습 연구
+  status: Under review
+  paper: J. Bae and J.-H. Ahn
+  image: /research/coef-sfl.webp
+
+- id: as-lora
+  title: Adaptive Selection of LoRA Components in Privacy-Preserving Federated Learning (AS-LoRA)
+  titleKo: 프라이버시 보존 연합학습을 위한 적응적 LoRA 선택 연구
+  status: Under review
+  paper: M. Kim, S. Park, Y. Han, and J.-H. Ahn
+  image: /research/as-lora.webp
+
+- id: multi-vla
+  title: Communication among Multiple VLA Agents under a Limited Communication Budget
+  titleKo: 제한된 통신량에서의 멀티 VLA 에이전트 간 통신 연구
+  status: Ongoing
+  image: /research/multi-vla.webp
+
+- id: adaptive-resolution-vlm
+  title: Question-Guided Adaptive Resolution Allocation for Efficient Vision-Language Models
+  titleKo: 질문 기반 적응적 해상도 할당을 통한 고효율 VLM 연구
+  status: Ongoing
+  image: /research/adaptive-resolution-vlm.webp

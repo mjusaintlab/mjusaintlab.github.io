@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import items from '../data/research.yaml';
+
+const tone = { Published: 'teal', 'Under review': 'amber', 'In preparation': 'violet', Ongoing: 'blue' };
+const num = (i) => String(i + 1).padStart(2, '0');
+---
+<Base title="Research" description="Recent and ongoing research at SAINT Lab.">
+  <PageHead title="Research" lead="Recent and ongoing work at SAINT Lab, one slide per project." />
+
+  <section class="research-index">
+    <div class="wrap">
+      <ol>
+        {items.map((r, i) => (
+          <li>
+            <a href={`#${r.id}`}>
+              <span class="ri-num">{num(i)}</span>
+              <span class="ri-title">{r.titleKo}</span>
+              <span class={`tag tone-${tone[r.status] ?? 'blue'}`}>{r.status}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  {items.map((r, i) => (
+    <section class="research-item" id={r.id}>
+      <div class="wrap">
+        <header>
+          <span class="ri-num">{num(i)}</span>
+          <div>
+            <h2>{r.title}</h2>
+            <p class="research-meta">
+              <span class={`tag tone-${tone[r.status] ?? 'blue'}`}>{r.status}</span>
+              {r.paper && <span>{r.paper}</span>}
+            </p>
+          </div>
+        </header>
+        <a class="slide" href={r.image} target="_blank" rel="noopener" aria-label={`${r.titleKo} 슬라이드 크게 보기`}>
+          <img src={r.image} alt={`${r.titleKo} 연구 개요 슬라이드`} width="2000" height="1016" loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+        </a>
+      </div>
+    </section>
+  ))}
+</Base>

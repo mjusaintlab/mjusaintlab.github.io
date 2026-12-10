@@ -11,7 +11,9 @@
 | 고칠 것 | 파일 |
 |---|---|
 | 소식 (홈의 News) | `src/data/news.yaml` |
-| 구성원 추가, 졸업 처리 | `src/data/members.yaml` |
+| Research 페이지 항목 (슬라이드 이미지는 `public/research/`) | `src/data/research.yaml` |
+| 교수님 프로필, 구성원 추가, 졸업 처리 | `src/data/members.yaml` |
+| Board 게시물 | `src/data/board.yaml` |
 | 논문, 특허 추가 | `src/data/publications.yaml` |
 | 연구 과제 | `src/data/projects.yaml` |
 | 홈 문구 (히어로, Vision, 연구 분야 카드, Join us), 주소, 로고 | `src/data/site.yaml` |
@@ -33,7 +35,7 @@ npm run dev
 
 ## 구조
 
-- `src/pages/` 페이지 (Home, People, Publications, Projects)
+- `src/pages/` 페이지 (Home, Research, Publications, Professor, Members, Board, Projects)
 - `src/layouts/Base.astro` 헤더, 푸터
 - `src/styles/global.css` 스타일 전체
 - `.github/workflows/deploy.yml` 배포
