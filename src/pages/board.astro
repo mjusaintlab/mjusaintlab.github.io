@@ -35,7 +35,7 @@ const count = (c) => posts.filter((p) => p.category === c).length;
                 data-title={p.title}
                 aria-label={`${p.title} 사진 크게 보기`}
               >
-                <img src={p.images[0]} alt="" loading="lazy" decoding="async" />
+                <img src={p.images[0]} alt="" loading="lazy" decoding="async" style={p.focus ? `object-position: center ${p.focus}` : undefined} />
                 {p.images.length > 1 && <span class="board-count">사진 {p.images.length}장</span>}
               </button>
             )}

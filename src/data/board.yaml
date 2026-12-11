@@ -1,6 +1,7 @@
 # Board 게시물. 과거 → 최신 순서로 적습니다. 새 글은 맨 아래에 추가하면 페이지에서는 맨 위에 표시됩니다.
 # category: News 또는 Photo. date: 표시용 날짜 (선택). images: public/ 아래 이미지 경로 목록 (선택).
 # body: 내용 한 줄 (선택). who: 사람 (선택).
+# focus: 썸네일에서 보여줄 세로 위치 (선택). 0%는 사진 맨 위, 100%는 맨 아래. 기본값은 22%.
 
 - category: Photo
   title: 2023년 한국방송미디어공학회 추계학술대회
@@ -58,6 +59,7 @@
   body: AI 응용 부문 창작상 수상
   who: "서동주, 최민석 연구원 (팀명: 솜석주)"
   date: "2024.10.04"
+  focus: 78%
   images:
     - /board/2024-creative-sw-contest-1.webp
 
@@ -100,3 +102,20 @@
   date: "2025.12.18"
   images:
     - /board/2025-rise-capstone-award-1.webp
+
+- category: News
+  title: "[명지대] 제5회 창의적 SW프로그램 경진대회"
+  body: 창작상 수상
+  who: "박시은 연구원 (팀명: FitOrder)"
+  date: "2026"
+  images:
+    - /board/2026-creative-sw-contest-1.webp
+
+- category: News
+  title: "[IEEE Seoul Section] 2026 IEEE Seoul Section Student Paper Contest"
+  body: Bronze Prize 수상
+  who: 박시은, 김윤지 연구원
+  date: "2026.12.05"
+  images:
+    - /board/2026-ieee-seoul-student-paper-contest-0.webp
+    - /board/2026-ieee-seoul-student-paper-contest-1.webp
