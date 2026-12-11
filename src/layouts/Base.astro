@@ -64,7 +64,7 @@ const nav = [
         };
         toggle.addEventListener('click', () => set(!header.classList.contains('nav-open')));
         header.querySelectorAll('nav a').forEach((a) => a.addEventListener('click', () => set(false)));
-        document.addEventListener('click', (e) => { if (!header.contains(e.target)) set(false); });
+        document.addEventListener('click', (e) => { if (!header.contains(e.target) || e.target === header) set(false); });
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
       })();
     </script>

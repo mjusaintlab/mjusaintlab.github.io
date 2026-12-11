@@ -16,7 +16,7 @@ const initials = (name) => name.split(/[\s-]+/).map((w) => w[0]).join('').slice(
           {prof.photo ? <img src={prof.photo} alt={prof.name} /> : <span>{initials(prof.name)}</span>}
         </div>
         <div>
-          <h2 class="prof-name">{prof.name} <span>{prof.nameKo}</span></h2>
+          <h2 class="prof-name">{prof.name}</h2>
           <p class="prof-title">{prof.title}</p>
           {prof.affiliation.map((line) => <p class="prof-aff">{line}</p>)}
           <ul class="prof-links">
