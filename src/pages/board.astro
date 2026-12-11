@@ -3,28 +3,96 @@ import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import data from '../data/board.yaml';
 
-const posts = data ?? [];
+// board.yaml은 과거 → 최신 순서. 페이지에는 최신 글이 위로 오게 뒤집어 표시합니다.
+const posts = [...(data ?? [])].reverse();
+const categories = [...new Set(posts.map((p) => p.category))];
+const count = (c) => posts.filter((p) => p.category === c).length;
 ---
 <Base title="Board">
   <PageHead title="Board" />
 
-  <section class="band">
+  <section class="board">
     <div class="wrap">
-      {posts.length === 0 ? (
-        <p class="muted">No posts yet.</p>
-      ) : (
-        <ul class="pubs">
-          {posts.map((p) => (
-            <li>
-              <span class="pub-year">{p.date}</span>
-              <div>
-                <p class="pub-title">{p.link ? <a href={p.link}>{p.title}</a> : p.title}</p>
-                {p.body && <p class="pub-meta">{p.body}</p>}
-              </div>
-            </li>
+      {posts.length === 0 && <p class="muted">No posts yet.</p>}
+
+      {posts.length > 0 && (
+        <div class="board-filter" role="group" aria-label="분류">
+          <button type="button" data-filter="all" aria-pressed="true">All<span>{posts.length}</span></button>
+          {categories.map((c) => (
+            <button type="button" data-filter={c} aria-pressed="false">{c}<span>{count(c)}</span></button>
           ))}
-        </ul>
+        </div>
       )}
+
+      <ul class="board-grid">
+        {posts.map((p) => (
+          <li class="board-card" data-category={p.category}>
+            {p.images?.length > 0 && (
+              <button
+                type="button"
+                class="board-thumb"
+                data-images={JSON.stringify(p.images)}
+                data-title={p.title}
+                aria-label={`${p.title} 사진 크게 보기`}
+              >
+                <img src={p.images[0]} alt="" loading="lazy" decoding="async" />
+                {p.images.length > 1 && <span class="board-count">사진 {p.images.length}장</span>}
+              </button>
+            )}
+            <div class="board-text">
+              <p class="board-meta"><b>{p.category}</b>{p.date && <span>{p.date}</span>}</p>
+              <h2>{p.title}</h2>
+              {p.body && <p class="board-body">{p.body}</p>}
+              {p.who && <p class="board-who">{p.who}</p>}
+            </div>
+          </li>
+        ))}
+      </ul>
     </div>
   </section>
+
+  <dialog class="lightbox" aria-label="사진 보기">
+    <button type="button" class="lightbox-close">닫기</button>
+    <div class="lightbox-inner">
+      <p class="lightbox-title"></p>
+      <div class="lightbox-images"></div>
+    </div>
+  </dialog>
+
+  <script is:inline>
+    (() => {
+      const dialog = document.querySelector('.lightbox');
+      const title = dialog.querySelector('.lightbox-title');
+      const box = dialog.querySelector('.lightbox-images');
+      const inner = dialog.querySelector('.lightbox-inner');
+
+      document.querySelectorAll('.board-thumb').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          title.textContent = btn.dataset.title;
+          box.replaceChildren(
+            ...JSON.parse(btn.dataset.images).map((src) => {
+              const img = document.createElement('img');
+              img.src = src;
+              img.alt = btn.dataset.title;
+              return img;
+            })
+          );
+          dialog.showModal();
+          inner.scrollTop = 0;
+        });
+      });
+      dialog.querySelector('.lightbox-close').addEventListener('click', () => dialog.close());
+      inner.addEventListener('click', (e) => { if (e.target === inner || e.target === box) dialog.close(); });
+
+      const filters = document.querySelectorAll('.board-filter button');
+      filters.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          filters.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+          document.querySelectorAll('.board-card').forEach((card) => {
+            card.hidden = btn.dataset.filter !== 'all' && card.dataset.category !== btn.dataset.filter;
+          });
+        });
+      });
+    })();
+  </script>
 </Base>

@@ -1,7 +1,102 @@
-# Board 게시물. 맨 위에 새 글을 추가하세요. 비어 있으면 "No posts yet."이 표시됩니다.
-# 예시:
-# - date: "2026.12.10"
-#   title: 제목
-#   body: 내용 (선택)
-#   link: https://... (선택)
-[]
+# Board 게시물. 과거 → 최신 순서로 적습니다. 새 글은 맨 아래에 추가하면 페이지에서는 맨 위에 표시됩니다.
+# category: News 또는 Photo. date: 표시용 날짜 (선택). images: public/ 아래 이미지 경로 목록 (선택).
+# body: 내용 한 줄 (선택). who: 사람 (선택).
+
+- category: Photo
+  title: 2023년 한국방송미디어공학회 추계학술대회
+  date: "2023"
+  images:
+    - /board/2023-kibme-fall-1.webp
+    - /board/2023-kibme-fall-2.webp
+
+- category: Photo
+  title: 교수님 결혼식
+  date: "2023.11.11"
+  images:
+    - /board/2023-professor-wedding-1.webp
+
+- category: Photo
+  title: 2024년도 한국통신학회 동계종합학술발표회
+  date: "2024.01"
+  images:
+    - /board/2024-kics-winter-1.webp
+
+- category: News
+  title: "[명지대] 2023학년도 전기 학위 수여식"
+  body: 공로상 수상 (과차석 졸업)
+  who: 김가연 연구원
+  date: "2024.02.21"
+  images:
+    - /board/2024-degree-ceremony-award-1.webp
+
+- category: News
+  title: "[한국통신학회] 2024년도 동계종합학술발표회"
+  body: 우수논문상 수상
+  who: 안진현 교수님
+  date: "2024"
+  images:
+    - /board/2024-kics-winter-best-paper-1.webp
+
+- category: News
+  title: "[명지대] 2023학년도 전기 학위 수여식"
+  body: 학장상 수상 (과수석 졸업)
+  who: 박서윤 연구원
+  date: "2024.02.21"
+  images:
+    - /board/2024-degree-ceremony-dean-award-1.webp
+
+- category: News
+  title: "[명지대] 2024년도 컴퓨터공학과 캡스톤 경진대회"
+  body: 동상 수상
+  who: 김명준 연구원
+  date: "2024.06.10"
+  images:
+    - /board/2024-capstone-bronze-1.webp
+
+- category: News
+  title: "[명지대] 제3회 2024년도 창의적 SW프로그램 경진대회"
+  body: AI 응용 부문 창작상 수상
+  who: "서동주, 최민석 연구원 (팀명: 솜석주)"
+  date: "2024.10.04"
+  images:
+    - /board/2024-creative-sw-contest-1.webp
+
+- category: News
+  title: "[명지대] 2024 ChatGPT 기반 AI 실전활용 경진대회"
+  body: 우수상 수상
+  who: 최민석 연구원
+  date: "2024"
+  images:
+    - /board/2024-chatgpt-contest-1.webp
+
+- category: News
+  title: "[명지대] 국가우수장학금(이공계) 장학생"
+  body: 명지대 이공계열 통합수석
+  who: 이유현 연구원
+  date: "2024.11.20"
+  images:
+    - /board/2024-national-scholarship-1.webp
+
+- category: News
+  title: "[한국통신학회] 2025년도 하계종합학술발표회 아이디어 경진대회"
+  body: 장려상
+  who: 박시은 연구원
+  date: "2025.06.20"
+  images:
+    - /board/2025-kics-summer-idea-contest-1.webp
+
+- category: News
+  title: "[한국통신학회] 2025년도 하계종합학술발표회 아이디어 경진대회"
+  body: 후원업체상
+  who: 김윤지 연구원
+  date: "2025.06.20"
+  images:
+    - /board/2025-kics-summer-sponsor-award-1.webp
+
+- category: News
+  title: 2025년도 2학기 경기 RISE 지산학융합캡스톤 경진대회
+  body: 우수상 (3등)
+  who: 정상민 연구원
+  date: "2025.12.18"
+  images:
+    - /board/2025-rise-capstone-award-1.webp
