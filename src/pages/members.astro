@@ -39,8 +39,7 @@ const initials = (name) => name.split(/\s+/).map((w) => w[0]).join('').slice(0, 
           {g.people.map((p) => (
             <li>
               <span class="row-name">{p.link ? <a href={p.link}>{p.name}</a> : p.name}</span>
-              <span class="muted">{[p.detail, p.interests].filter(Boolean).join(' · ')}</span>
-              <span>{p.now ?? ''}</span>
+              <span class="muted">{p.now ?? ''}</span>
             </li>
           ))}
         </ul>

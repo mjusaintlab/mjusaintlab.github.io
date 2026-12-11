@@ -39,60 +39,71 @@ professor:
 groups:
   - title: M.S. Students
     people:
-      - name: Myoungjun Kim
-        detail: M.S. course, from Mar. 2025
-        background: B.S. Computer Engineering, Myongji University
-        interests: NLP, Model Compression
-        email: tjmjtjmj2237@mju.ac.kr
-        link: https://myoungjun-kim.notion.site
-        photo: /members/myoungjun-kim.webp
-      - name: Yoonji Kim
-        detail: M.S. course, from Mar. 2026
-        background: B.S. Information and Communication Engineering, Myongji University
-        interests: Model Compression, Federated Learning, Split Learning
-        email: yoonji0821@mju.ac.kr
-        photo: /members/yoonji-kim.webp
       - name: Junwoo Bae
-        detail: M.S. course, from Mar. 2026
-        background: B.S. Information and Communication Engineering, Myongji University
+        detail: M.S. Program (03/2026 ~ )
+        background: B.S. Dept. Information and Communication Engineering at Myongji University
         interests: Federated Learning, Split Learning
         email: ag660340@naver.com
         photo: /members/junwoo-bae.webp
-
-  - title: Undergraduate Interns
-    people:
+      - name: Yoonji Kim
+        detail: M.S. Program (03/2026 ~ )
+        background: B.S. Dept. Information and Communication Engineering at Myongji University
+        interests: Model Compression, Federated Learning, Split Learning
+        email: yoonji0821@mju.ac.kr
+        photo: /members/yoonji-kim.webp
+      - name: Sangmin Jeong
+        detail: M.S. Program (09/2026 ~ )
+        background: B.S. Dept. Information and Communication Engineering at Myongji University
+        interests: Token Communication, VLM, VLA
+        email: jsmm0604@mju.ac.kr
+        photo: /members/sangmin-jeong.webp
       - name: Sieun Park
-        background: Information and Communication Engineering, Myongji University
-        interests: AI/ML
+        detail: M.S. Program (09/2026 ~ )
+        background: B.S. Dept. Information and Communication Engineering at Myongji University
+        interests: VLM
         email: plscew@mju.ac.kr
         photo: /members/sieun-park.webp
-      - name: Sangmin Jeong
-        background: Information and Communication Engineering, Myongji University
-        interests: VLM, Federated Learning
-        email: jsmm0604@naver.com
-        photo: /members/sangmin-jeong.webp
+
+  - title: Undergraduate Students
+    people:
       - name: Jiwon Park
-        background: Information and Communication Engineering, Myongji University
+        background: B.S. Dept. Information and Communication Engineering at Myongji University
         interests: AI/ML, LLM
         email: jzg1p5@gmail.com
         photo: /members/jiwon-park.webp
       - name: Doyeong Lee
-        background: Information and Communication Engineering, Myongji University
-        interests: LLM, VLM, Model Compression
+        background: B.S. Dept. Information and Communication Engineering at Myongji University
+        interests: VLA
         email: dopal0426@gmail.com
         photo: /members/doyeong-lee.webp
+      - name: Minchan Kim
+        background: B.S. Dept. Information and Communication Engineering at Myongji University
+        interests: AI/ML, LLM
+        email: mckim1215@gmail.com
+        photo: /members/minchan-kim.webp
+      - name: Chan Park
+        background: B.S. Dept. Information and Communication Engineering at Myongji University
+        interests: AI/ML, LLM
+        email: pc0301@mju.ac.kr
+        photo: /members/chan-park.webp
 
   - title: Alumni
     people:
       - name: Seoyun Park
         detail: M.S. Program (03/2024 ~ 02/2026)
         background: B.S. Dept. Information and Communication Engineering at Myongji University
-        link: https://seoyunpark.notion.site
+        email: dhn04100@mju.ac.kr
         photo: /members/seoyun-park.webp
       - name: Yeeun Ma
         detail: M.S. Program (03/2024 ~ 02/2026)
-        background: B.S. Dept. Information and Communication Engineering at Myongji University
+        background: B.S. Dept. Mathematics at Myongji University
+        email: k41031614@mju.ac.kr
         photo: /members/yeeun-ma.webp
+      - name: Myoungjun Kim
+        detail: M.S. Program (03/2025 ~ 02/2027)
+        background: B.S. Dept. Computer Engineering at Myongji University
+        email: tjmjtjmj2237@mju.ac.kr
+        photo: /members/myoungjun-kim.webp
 
 # 과거 구성원. 표 형태로 간단히 표시됩니다.
 alumni:
