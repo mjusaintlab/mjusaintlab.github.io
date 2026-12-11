@@ -228,6 +228,8 @@ strong { color: var(--ink); font-weight: 650; }
 .people h3 a:hover { color: var(--blue); }
 .people p { font-size: 14px; margin: 0 0 3px; line-height: 1.5; overflow-wrap: anywhere; }
 .people p a { color: var(--blue); text-decoration: none; }
+.people .person-now { margin-top: 14px; }
+.people .person-now + .person-email { margin-top: 0; }
 .people .person-email { margin-top: 14px; }
 
 .rows { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
@@ -443,7 +445,7 @@ strong { color: var(--ink); font-weight: 650; }
   .people li { grid-template-columns: 88px minmax(0, 1fr); gap: 14px; padding: 12px; }
   .people h3 { font-size: 17px; margin-bottom: 5px; }
   .people p { font-size: 13px; }
-  .people .person-email { margin-top: 8px; }
+  .people .person-email, .people .person-now { margin-top: 8px; }
   .rows li { padding: 11px 16px; font-size: 13.5px; }
   .row-name { font-size: 14.5px; }
 

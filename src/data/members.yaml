@@ -125,6 +125,7 @@ groups:
         email: k41031614@mju.ac.kr
         photo: /members/yeeun-ma.webp
       - name: Myoungjun Kim
+        now: ML Engineer, 에이아이웍스
         detail: M.S. Program (03/2025 ~ 02/2027)
         background: B.S. Dept. Computer Engineering at Myongji University
         email: tjmjtjmj2237@mju.ac.kr
@@ -143,7 +144,6 @@ alumni:
       - name: Dongju Seo
         interests: Autonomous Driving, Computer Vision
         now: M.S. program, Chung-Ang University
-        link: https://equinox-decimal-c26.notion.site
       - name: Minseok Choi
         interests: AI/ML
         now: ML Engineer, 이투스에듀(주)

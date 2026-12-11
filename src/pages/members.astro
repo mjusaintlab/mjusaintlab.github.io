@@ -22,6 +22,7 @@ const initials = (name) => name.split(/\s+/).map((w) => w[0]).join('').slice(0, 
                 <h3>{p.link ? <a href={p.link}>{p.name}</a> : p.name}</h3>
                 {p.detail && <p class="muted">{p.detail}</p>}
                 {p.background && <p class="muted">{p.background}</p>}
+                {p.now && <p class="person-now">{p.now}</p>}
                 {p.email && <p class="person-email">E-mail: <a href={`mailto:${p.email}`}>{p.email}</a></p>}
               </div>
             </li>
