@@ -6,6 +6,24 @@ fullName: Superior Artificial Intelligence aNd Theory Laboratory
 affiliation: Myongji University
 established: 2022
 
+# 검색엔진용 정보. 화면에는 보이지 않고 검색 결과와 브라우저 탭 제목에만 쓰입니다.
+seo:
+  homeTitle: SAINT Lab · Myongji University · 명지대학교 안진현 교수 연구실
+  description: >-
+    SAINT Lab (Superior Artificial Intelligence aNd Theory Laboratory) at Myongji University,
+    led by Prof. Jin-Hyun Ahn. 명지대학교 정보통신공학과 안진현 교수 연구실.
+  # 안쪽 페이지 설명 뒤에 붙는 문구
+  tagline: SAINT Lab, Myongji University. 명지대학교 정보통신공학과 안진현 교수 연구실.
+  nameKo: 명지대학교 안진현 교수 연구실
+  universityKo: 명지대학교
+  universityUrl: https://www.mju.ac.kr
+  # 카카오톡, 슬랙 등에 링크를 붙였을 때 보이는 미리보기 이미지
+  image: /hero-poster.jpg
+  # 구글 서치 콘솔, 네이버 서치어드바이저에서 받은 소유 확인 코드(content 값)를 따옴표 안에 붙여 넣으세요.
+  verification:
+    google: ""
+    naver: ""
+
 # 헤더 로고 심벌. public/ 아래 경로.
 logo: /logo.png
 

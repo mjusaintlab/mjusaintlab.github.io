@@ -4,10 +4,24 @@ import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 import '../styles/global.css';
 import site from '../data/site.yaml';
 
-const { title, description } = Astro.props;
-const pageTitle = title ? `${title} · ${site.name}` : `${site.name} · ${site.affiliation}`;
-const desc = description ?? site.hero.sub;
+const { title, description, jsonld } = Astro.props;
+const seo = site.seo ?? {};
+const pageTitle = title ? `${title} · ${site.name} · ${site.affiliation}` : (seo.homeTitle ?? `${site.name} · ${site.affiliation}`);
+const desc = description ?? (title ? `${title} · ${seo.tagline ?? site.affiliation}` : (seo.description ?? site.hero.sub));
 const path = Astro.url.pathname;
+const canonical = new URL(path, Astro.site);
+const ogImage = seo.image ? new URL(seo.image, Astro.site) : null;
+// 검색엔진이 사이트와 연구실을 알아보도록 돕는 구조화 데이터 (화면에는 보이지 않습니다)
+const siteLd = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'SAINT Lab', alternateName: [`SAINT Lab ${site.suffix}`, seo.nameKo].filter(Boolean), url: Astro.site },
+  {
+    '@context': 'https://schema.org', '@type': 'ResearchOrganization', name: 'SAINT Lab',
+    alternateName: [site.fullName, seo.nameKo].filter(Boolean), url: Astro.site,
+    logo: new URL(site.logo, Astro.site), email: site.contact.email, foundingDate: String(site.established),
+    parentOrganization: { '@type': 'CollegeOrUniversity', name: site.affiliation, alternateName: seo.universityKo, url: seo.universityUrl },
+  },
+];
+const ld = [...(path === '/' ? siteLd : []), ...(jsonld ? [jsonld] : [])];
 const nav = [
   { href: '/', label: 'Home', match: (p) => p === '/' },
   { href: '/professor/', label: 'Professor', match: (p) => p.startsWith('/professor') },
@@ -28,7 +42,15 @@ const nav = [
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={desc} />
     <meta property="og:type" content="website" />
-    <link rel="canonical" href={new URL(path, Astro.site)} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="SAINT Lab" />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    <link rel="canonical" href={canonical} />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    {seo.verification?.google && <meta name="google-site-verification" content={seo.verification.google} />}
+    {seo.verification?.naver && <meta name="naver-site-verification" content={seo.verification.naver} />}
+    {ld.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)} />)}
     <link rel="icon" href="/favicon.png" type="image/png" />
   </head>
   <body>

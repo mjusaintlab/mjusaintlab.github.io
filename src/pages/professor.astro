@@ -5,8 +5,16 @@ import data from '../data/members.yaml';
 
 const prof = data.professor;
 const initials = (name) => name.split(/[\s-]+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
+// 검색엔진용 인물 정보 (화면에는 보이지 않습니다)
+const personLd = {
+  '@context': 'https://schema.org', '@type': 'Person', name: prof.name, alternateName: prof.nameKo,
+  jobTitle: prof.title, url: new URL('/professor/', Astro.site), image: prof.photo && new URL(prof.photo, Astro.site),
+  affiliation: { '@type': 'CollegeOrUniversity', name: 'Myongji University', alternateName: '명지대학교' },
+  sameAs: [prof.scholar].filter(Boolean),
+};
+const profDesc = `${prof.name} (${prof.nameKo}), ${prof.title}, ${prof.affiliation.join(' ')}. Head of SAINT Lab.`;
 ---
-<Base title="Professor">
+<Base title="Professor" description={profDesc} jsonld={personLd}>
   <PageHead title="Professor" />
 
   <section class="band">
