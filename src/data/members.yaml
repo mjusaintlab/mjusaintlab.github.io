@@ -86,6 +86,18 @@ groups:
         interests: VLM
         email: plscew@mju.ac.kr
         photo: /members/sieun-park.webp
+      - name: Minchan Kim
+        detail: M.S. Program (03/2027 ~ )
+        background: B.S. Dept. Information and Communication Engineering at Myongji University
+        interests: AI/ML, LLM
+        email: mckim1215@gmail.com
+        photo: /members/minchan-kim.webp
+      - name: Doyeong Lee
+        detail: M.S. Program (03/2027 ~ )
+        background: B.S. Dept. Information and Communication Engineering at Myongji University
+        interests: VLA
+        email: dopal0426@gmail.com
+        photo: /members/doyeong-lee.webp
 
   - title: Undergraduate Students
     people:
@@ -94,16 +106,6 @@ groups:
         interests: AI/ML, LLM
         email: jzg1p5@gmail.com
         photo: /members/jiwon-park.webp
-      - name: Doyeong Lee
-        background: B.S. Dept. Information and Communication Engineering at Myongji University
-        interests: VLA
-        email: dopal0426@gmail.com
-        photo: /members/doyeong-lee.webp
-      - name: Minchan Kim
-        background: B.S. Dept. Information and Communication Engineering at Myongji University
-        interests: AI/ML, LLM
-        email: mckim1215@gmail.com
-        photo: /members/minchan-kim.webp
       - name: Chan Park
         background: B.S. Dept. Information and Communication Engineering at Myongji University
         interests: AI/ML, LLM
