@@ -9,6 +9,13 @@
   paper: S. Park, M. Kim, Y. Ma, D. H. Kim, C. You, and J.-H. Ahn, IEEE Transactions on Multimedia, vol. 28, pp. 9034–9046, 2026
   image: /research/p3c.webp
 
+- id: as-lora
+  title: Adaptive Selection of LoRA Components in Privacy-Preserving Federated Learning (AS-LoRA)
+  titleKo: 프라이버시 보존 연합학습을 위한 적응적 LoRA 선택 연구
+  status: Under review
+  paper: M. Kim, S. Park, Y. Han, and J.-H. Ahn
+  image: /research/as-lora.webp
+
 - id: groupair-vsl
   title: "Beyond a Single Sum: Group-Wise Over-the-Air Split Learning for Multi-View Edge Intelligence"
   titleKo: 그룹 단위 AirComp를 통한 Multi-view 분할학습 연구
@@ -23,12 +30,12 @@
   paper: J. Bae and J.-H. Ahn
   image: /research/coef-sfl.webp
 
-- id: as-lora
-  title: Adaptive Selection of LoRA Components in Privacy-Preserving Federated Learning (AS-LoRA)
-  titleKo: 프라이버시 보존 연합학습을 위한 적응적 LoRA 선택 연구
-  status: Under review
-  paper: M. Kim, S. Park, Y. Han, and J.-H. Ahn
-  image: /research/as-lora.webp
+- id: adaptive-resolution-vlm
+  title: Question-Guided Adaptive Resolution Allocation for Efficient Vision-Language Models
+  titleKo: 질문 기반 적응적 해상도 할당을 통한 고효율 VLM 연구
+  status: Ongoing
+  paper: S. Park, S. Jeong, and J.-H. Ahn
+  image: /research/adaptive-resolution-vlm.webp
 
 - id: multi-vla
   title: Communication among Multiple VLA Agents under a Limited Communication Budget
@@ -36,10 +43,3 @@
   status: Ongoing
   paper: D. Lee and J.-H. Ahn
   image: /research/multi-vla.webp
-
-- id: adaptive-resolution-vlm
-  title: Question-Guided Adaptive Resolution Allocation for Efficient Vision-Language Models
-  titleKo: 질문 기반 적응적 해상도 할당을 통한 고효율 VLM 연구
-  status: Ongoing
-  paper: S. Park, S. Jeong, and J.-H. Ahn
-  image: /research/adaptive-resolution-vlm.webp
