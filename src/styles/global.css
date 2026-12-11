@@ -263,7 +263,7 @@ strong { color: var(--ink); font-weight: 650; }
 .research-index ol { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .research-index li + li { border-top: 1px solid var(--line); }
 .research-index a {
-  display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 12px; align-items: center;
+  display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; align-items: center;
   padding: 14px 24px; text-decoration: none; color: var(--ink); font-weight: 600; font-size: 15.5px;
 }
 .research-index a:hover { background: #f8f9fd; }
@@ -280,7 +280,6 @@ strong { color: var(--ink); font-weight: 650; }
 .slide:hover { border-color: #c3cbe0; }
 @media (max-width: 900px) {
   .research-index a { grid-template-columns: 30px minmax(0, 1fr); padding: 14px 16px; }
-  .research-index a .tag { grid-column: 2; justify-self: start; }
   .research-item { padding-top: 40px; }
   .research-item header { grid-template-columns: 30px minmax(0, 1fr); }
 }

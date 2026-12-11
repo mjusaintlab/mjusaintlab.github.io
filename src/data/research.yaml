@@ -34,10 +34,12 @@
   title: Communication among Multiple VLA Agents under a Limited Communication Budget
   titleKo: 제한된 통신량에서의 멀티 VLA 에이전트 간 통신 연구
   status: Ongoing
+  paper: D. Lee and J.-H. Ahn
   image: /research/multi-vla.webp
 
 - id: adaptive-resolution-vlm
   title: Question-Guided Adaptive Resolution Allocation for Efficient Vision-Language Models
   titleKo: 질문 기반 적응적 해상도 할당을 통한 고효율 VLM 연구
   status: Ongoing
+  paper: S. Jeong, S. Park, and J.-H. Ahn
   image: /research/adaptive-resolution-vlm.webp

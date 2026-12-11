@@ -3,11 +3,10 @@ import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import items from '../data/research.yaml';
 
-const tone = { Published: 'teal', 'Under review': 'amber', 'In preparation': 'violet', Ongoing: 'blue' };
 const num = (i) => String(i + 1).padStart(2, '0');
 ---
 <Base title="Research" description="Recent and ongoing research at SAINT Lab.">
-  <PageHead title="Research" lead="Recent and ongoing work at SAINT Lab, one slide per project." />
+  <PageHead title="Research" />
 
   <section class="research-index">
     <div class="wrap">
@@ -17,7 +16,6 @@ const num = (i) => String(i + 1).padStart(2, '0');
             <a href={`#${r.id}`}>
               <span class="ri-num">{num(i)}</span>
               <span class="ri-title">{r.titleKo}</span>
-              <span class={`tag tone-${tone[r.status] ?? 'blue'}`}>{r.status}</span>
             </a>
           </li>
         ))}
@@ -32,10 +30,7 @@ const num = (i) => String(i + 1).padStart(2, '0');
           <span class="ri-num">{num(i)}</span>
           <div>
             <h2>{r.title}</h2>
-            <p class="research-meta">
-              <span class={`tag tone-${tone[r.status] ?? 'blue'}`}>{r.status}</span>
-              {r.paper && <span>{r.paper}</span>}
-            </p>
+            {r.paper && <p class="research-meta">{r.paper}</p>}
           </div>
         </header>
         <a class="slide" href={r.image} target="_blank" rel="noopener" aria-label={`${r.titleKo} 슬라이드 크게 보기`}>
