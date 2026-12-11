@@ -25,19 +25,17 @@ const tagTone = { Award: 'amber', Publication: 'blue', Lab: 'violet', Grant: 'te
 
 ---
 <Base>
-  <section class="hero">
-    {media && isVideo && <video class="hero-media" src={media} autoplay muted loop playsinline></video>}
+  <section class:list={['hero', { 'hero-has-media': media }]}>
+    {media && isVideo && <video class="hero-media" src={media} poster={site.hero.poster || undefined} autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>}
     {media && !isVideo && <img class="hero-media" src={media} alt="" />}
     {media && <div class="hero-shade"></div>}
     <div class="wrap hero-inner">
       <p class="hero-eyebrow">{site.hero.eyebrow}</p>
       <h1>{site.hero.headline.replaceAll(' × ', '\u00a0×\u00a0')}</h1>
-      <div class="hero-foot">
-        <p class="hero-sub">{site.hero.sub}</p>
-        <div class="hero-cta">
-          <a class="btn btn-light" href="#research">Our vision</a>
-          <a class="btn btn-ghost" href="#join">Join us</a>
-        </div>
+      <p class="hero-sub">{site.hero.sub}</p>
+      <div class="hero-cta">
+        <a class="btn btn-light" href="#research">Our vision</a>
+        <a class="btn btn-ghost" href="#join">Join us</a>
       </div>
     </div>
   </section>

@@ -7,7 +7,7 @@ professor:
   title: Associate Professor
   affiliation: Department of Information and Communication Engineering, College of ICT Convergence, Myongji University
   email: wlsgus3396@mju.ac.kr
-  photo: ""
+  photo: /members/jinhyun-ahn.webp
   scholar: https://scholar.google.com/citations?user=yTqNBicAAAAJ
   interests:
     - Distributed computing, federated learning
@@ -45,19 +45,19 @@ groups:
         interests: NLP, Model Compression
         email: tjmjtjmj2237@mju.ac.kr
         link: https://myoungjun-kim.notion.site
-        photo: ""
+        photo: /members/myoungjun-kim.webp
       - name: Yoonji Kim
         detail: M.S. course, from Mar. 2026
         background: B.S. Information and Communication Engineering, Myongji University
         interests: Model Compression, Federated Learning, Split Learning
         email: yoonji0821@mju.ac.kr
-        photo: ""
+        photo: /members/yoonji-kim.webp
       - name: Junwoo Bae
         detail: M.S. course, from Mar. 2026
         background: B.S. Information and Communication Engineering, Myongji University
         interests: Federated Learning, Split Learning
         email: ag660340@naver.com
-        photo: ""
+        photo: /members/junwoo-bae.webp
 
   - title: Undergraduate Interns
     people:
@@ -65,17 +65,17 @@ groups:
         background: Information and Communication Engineering, Myongji University
         interests: AI/ML
         email: plscew@mju.ac.kr
-        photo: ""
+        photo: /members/sieun-park.webp
       - name: Sangmin Jeong
         background: Information and Communication Engineering, Myongji University
         interests: VLM, Federated Learning
         email: jsmm0604@naver.com
-        photo: ""
+        photo: /members/sangmin-jeong.webp
       - name: Jiwon Park
         background: Information and Communication Engineering, Myongji University
         interests: AI/ML, LLM
         email: jzg1p5@gmail.com
-        photo: ""
+        photo: /members/jiwon-park.webp
       - name: Serin Yoo
         background: Information and Communication Engineering, Myongji University
         interests: Computer Vision
@@ -85,7 +85,7 @@ groups:
         background: Information and Communication Engineering, Myongji University
         interests: LLM, VLM, Model Compression
         email: dopal0426@gmail.com
-        photo: ""
+        photo: /members/doyeong-lee.webp
 
 # 졸업생과 과거 구성원. 표 형태로 간단히 표시됩니다.
 alumni:

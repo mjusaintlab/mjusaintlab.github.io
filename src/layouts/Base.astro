@@ -10,10 +10,9 @@ const desc = description ?? site.hero.sub;
 const path = Astro.url.pathname;
 const nav = [
   { href: '/', label: 'Home', match: (p) => p === '/' },
-  { href: '/research/', label: 'Research', match: (p) => p.startsWith('/research') },
-  { href: '/publications/', label: 'Publications', match: (p) => p.startsWith('/publications') },
   { href: '/professor/', label: 'Professor', match: (p) => p.startsWith('/professor') },
   { href: '/members/', label: 'Members', match: (p) => p.startsWith('/members') },
+  { href: '/publications/', label: 'Publications', match: (p) => p.startsWith('/publications') },
   { href: '/board/', label: 'Board', match: (p) => p.startsWith('/board') },
 ];
 ---

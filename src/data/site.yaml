@@ -10,13 +10,15 @@ established: 2022
 logo: /logo.png
 
 hero:
-  eyebrow: Superior Artificial Intelligence aNd Theory Laboratory · Myongji University
+  eyebrow: Superior Artificial Intelligence aNd Theory Laboratory
   headline: Toward superintelligence through AI × ICT integration
   sub: >-
     We study how devices, edge servers and the cloud can sense, learn, communicate and act
     as one intelligence, grounding every system we build in rigorous theory.
-  # 히어로 배경 영상 또는 GIF (선택). public/ 아래 경로. 예: /hero.mp4. 비우면 남색 단색입니다.
-  media: ""
+  # 히어로 배경 영상 또는 GIF. public/ 아래 경로. 비우면 남색 단색입니다.
+  media: /hero.mp4
+  # 영상이 뜨기 전에 보이는 정지 이미지 (선택).
+  poster: /hero-poster.jpg
 
 vision:
   headline: Intelligence is not one giant model. It is many minds, connected.
