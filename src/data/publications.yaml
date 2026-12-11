@@ -6,11 +6,15 @@
     - authors: Myoungjun Kim, Sangwoo Park, Yoseob Han, and Jin-Hyun Ahn
       title: Adaptive Selection of LoRA Components in Privacy-Preserving Federated Learning
       venue: ICLR 2027 (under review)
-      year: 2027
+      year: 2026
     - authors: Junwoo Bae and Jin-Hyun Ahn
       title: "CoeF-SFL: Preserving Collaborative Server-Client Learning with Enhanced Communication Efficiency"
       venue: ICLR 2027 (under review)
-      year: 2027
+      year: 2026
+    - authors: Yeeun Ma, Myoungjun Kim, Seoyun Park, Dong Ho Kim, Cheolwoo You, and Jin-Hyun Ahn
+      title: Personalization based Federated Active Learning for Balancing between Uncertainty and Diversity
+      venue: Neural Networks (under review)
+      year: 2026
 
 - title: Journal
   items:
