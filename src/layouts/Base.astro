@@ -39,7 +39,10 @@ const nav = [
           <span class="brand-name">{site.name}</span>
           <span class="brand-suffix">{site.suffix}</span>
         </a>
-        <nav aria-label="Main">
+        <button type="button" class="nav-toggle" aria-label="메뉴" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="site-nav" aria-label="Main">
           {nav.map((n) => (
             <a href={n.href} aria-current={n.match?.(path) ? 'page' : undefined}>{n.label}</a>
           ))}
@@ -50,6 +53,21 @@ const nav = [
     <main>
       <slot />
     </main>
+
+    <script is:inline>
+      (() => {
+        const header = document.querySelector('.site-header');
+        const toggle = header.querySelector('.nav-toggle');
+        const set = (open) => {
+          header.classList.toggle('nav-open', open);
+          toggle.setAttribute('aria-expanded', String(open));
+        };
+        toggle.addEventListener('click', () => set(!header.classList.contains('nav-open')));
+        header.querySelectorAll('nav a').forEach((a) => a.addEventListener('click', () => set(false)));
+        document.addEventListener('click', (e) => { if (!header.contains(e.target)) set(false); });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
+      })();
+    </script>
 
     <footer class="site-footer">
       <div class="wrap footer-inner">
