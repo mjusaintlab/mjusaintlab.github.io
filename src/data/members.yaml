@@ -62,42 +62,43 @@ professor:
 groups:
   - title: M.S. Students
     people:
-      - name: Junwoo Bae
-        detail: M.S. Program (03/2026 ~ )
-        background: B.S. Dept. Information and Communication Engineering at Myongji University
-        interests: Federated Learning, Split Learning
-        email: ag660340@naver.com
-        photo: /members/junwoo-bae.webp
       - name: Yoonji Kim
         detail: M.S. Program (03/2026 ~ )
         background: B.S. Dept. Information and Communication Engineering at Myongji University
         interests: Model Compression, Federated Learning, Split Learning
         email: yoonji0821@mju.ac.kr
         photo: /members/yoonji-kim.webp
-      - name: Sangmin Jeong
-        detail: M.S. Program (09/2026 ~ )
+      - name: Junwoo Bae
+        detail: M.S. Program (03/2026 ~ )
         background: B.S. Dept. Information and Communication Engineering at Myongji University
-        interests: Token Communication, VLM, VLA
-        email: jsmm0604@mju.ac.kr
-        photo: /members/sangmin-jeong.webp
+        interests: Federated Learning, Split Learning
+        email: ag660340@naver.com
+        photo: /members/junwoo-bae.webp
       - name: Sieun Park
         detail: M.S. Program (09/2026 ~ )
         background: B.S. Dept. Information and Communication Engineering at Myongji University
         interests: VLM
         email: plscew@mju.ac.kr
         photo: /members/sieun-park.webp
-      - name: Minchan Kim
-        detail: M.S. Program (03/2027 ~ )
+      - name: Sangmin Jeong
+        detail: M.S. Program (09/2026 ~ )
         background: B.S. Dept. Information and Communication Engineering at Myongji University
-        interests: AI/ML, LLM
-        email: mckim1215@mju.ac.kr
-        photo: /members/minchan-kim.webp
+        interests: Token Communication, VLM, VLA
+        email: jsmm0604@mju.ac.kr
+        photo: /members/sangmin-jeong.webp
       - name: Doyeong Lee
         detail: M.S. Program (03/2027 ~ )
         background: B.S. Dept. Information and Communication Engineering at Myongji University
         interests: VLA
         email: dopal0426@gmail.com
         photo: /members/doyeong-lee.webp
+      - name: Minchan Kim
+        detail: M.S. Program (03/2027 ~ )
+        background: B.S. Dept. Information and Communication Engineering at Myongji University
+        interests: AI/ML, LLM
+        email: mckim1215@mju.ac.kr
+        photo: /members/minchan-kim.webp
+    
 
   - title: Undergraduate Students
     people:
