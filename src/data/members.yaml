@@ -142,12 +142,8 @@ alumni:
         interests: Federated Learning, Model Compression
       - name: Subhin Choe
         interests: Computer Vision
-      - name: Dongju Seo
-        interests: Autonomous Driving, Computer Vision
-        now: M.S. program, Chung-Ang University
-      - name: Minseok Choi
-        interests: AI/ML
-        now: ML Engineer, 이투스에듀(주)
+      - name: Sangjin Jeon
+        interests: Sensor AI
       - name: Yuhyeon Lee
         interests: Wearable Technology, Wearable Robot, AI/ML-SFL
         now: Integrated Ph.D. program, Korea University
@@ -155,8 +151,12 @@ alumni:
       - name: Hyomin Choi
         interests: Federated Learning, Deep Learning
         now: M.S. program, Yonsei University
-      - name: Sangjin Jeon
-        interests: Sensor AI
+      - name: Dongju Seo
+        interests: Autonomous Driving, Computer Vision
+        now: M.S. program, Chung-Ang University
+      - name: Minseok Choi
+        interests: AI/ML
+        now: ML Engineer, 이투스에듀(주)
       - name: Gayeon Kim
       - name: Seoyeon Shin
       - name: Seongyeob Ha
