@@ -2,39 +2,62 @@
 # photo: public/ 아래 경로 (예: /members/hong.jpg). 비워 두면 이니셜이 표시됩니다.
 
 professor:
-  name: Jinhyun Ahn
+  name: Jin-Hyun Ahn
   nameKo: 안진현
-  title: Associate Professor
-  affiliation: Department of Information and Communication Engineering, College of ICT Convergence, Myongji University
+  title: Associate professor
+  affiliation:
+    - Department of Information and Communication Engineering,
+    - College of ICT Convergence, Myongji University
   email: wlsgus3396@mju.ac.kr
-  photo: /members/jinhyun-ahn.webp
   scholar: https://scholar.google.com/citations?user=yTqNBicAAAAJ
-  interests:
-    - Distributed computing, federated learning
-    - Model compression, PEFT
-    - Statistical machine learning
-    - VLM / VLA
-    - Active learning
-    - Noise-robust machine learning
-    - Applications of AI in communication, medicine and high-volume video
+  photo: /members/jinhyun-ahn.webp
   education:
-    - period: Mar. 2016 – Aug. 2020
-      text: Ph.D. in Electrical Engineering, KAIST. Advisor Prof. Joonhyuk Kang
-    - period: Sep. 2013 – Feb. 2016
-      text: M.S. in Mathematical Science, KAIST. Advisor Prof. Ganguk Hwang
-    - period: Feb. 2009 – Aug. 2013
-      text: B.S. in Mathematical Science, KAIST
+    - school: Korea Advanced Institute of Science and Technology
+      location: Daejeon, Korea
+      degree: Ph.D. in Electrical Engineering, Mar. 2016 – Aug. 2020
+      area: Federated Learning, Distributed Computing, Stochastic Geometry
+      advisor: Prof. Joonhyuk Kang
+    - school: Korea Advanced Institute of Science and Technology
+      location: Daejeon, Korea
+      degree: Master of Science in Mathematical Science, Sep. 2013 – Feb. 2016
+      area: Stochastic Geometry, Probability Theory
+      advisor: Prof. Ganguk Hwang
+    - school: Korea Advanced Institute of Science and Technology
+      location: Daejeon, Korea
+      degree: Bachelor of Science in Mathematical Science, Feb. 2009 – Aug. 2013
   career:
-    - period: Sep. 2026 – present
-      text: Associate Professor and Chair, Department of Information and Communication Engineering, Myongji University
-    - period: Sep. 2022 – Aug. 2026
-      text: Assistant Professor, Department of Information and Communication Engineering, Myongji University
+    - period: Sep. 2022 – current
+      org: Myongji University
+      location: Yongin, Korea
+      dept: Department of Information and Communication Engineering
+      role: Associate professor
     - period: Oct. 2021 – Aug. 2022
-      text: Postdoctoral Research Associate, Department of Radiology, Harvard Medical School (with Prof. Quanzheng Li)
+      org: Harvard Medical School
+      location: Boston, USA
+      dept: Department of Radiology
+      role: Postdoctoral research associate (with Prof. Quanzheng Li)
     - period: Sep. 2020 – Sep. 2021
-      text: Postdoctoral Research Associate, School of Electrical Engineering, KAIST
+      org: KAIST
+      location: Daejeon, Korea
+      dept: School of Electrical Engineering
+      role: Postdoctoral research associate
     - period: Dec. 2018 – Sep. 2019
-      text: Visiting Scholar, Department of Engineering, King's College London (with Prof. Osvaldo Simeone)
+      org: King's College London
+      location: London, UK
+      dept: Department of Engineering
+      role: Visiting Scholar (with Prof. Osvaldo Simeone)
+  bio: >-
+    Jin-Hyun Ahn received his B.S. and M.S. degree in mathematics in 2013 and 2016, and Ph.D. degree
+    in electrical engineering in 2020, all from Korea Advanced Institute of Science and Technology
+    (KAIST), Daejeon, Korea. He is currently working as an associate professor at the Department of
+    Information and Communication Engineering, Myongji University, Yongin, Gyeonggi-do, South Korea.
+    His research interests lie in the field of probability theory, communication theory, and machine
+    learning, with a specific focus on federated learning. From January to September 2019, he was a
+    visiting researcher at King's Communications, Learning and Information Processing lab, King's
+    College London, United Kingdom. He worked as a research associate in KAIST from September 2019 to
+    September 2020. He was a research associate in the MGH/BWH Center for Advanced Medical Computing
+    and Analysis, department of radiology, Massachusetts General Hospital and Harvard Medical School
+    from October 2021 to August 2022.
 
 groups:
   - title: M.S. Students
