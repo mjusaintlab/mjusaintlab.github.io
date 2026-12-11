@@ -125,7 +125,6 @@ const tagTone = { Award: 'amber', Publication: 'blue', Lab: 'violet', Grant: 'te
         <h2>Visit us</h2>
         <p><strong>{c.building}</strong><br /><span class="muted">{site.affiliation}</span></p>
         {c.rooms.map((r) => <p><strong>{r.room}</strong> <span class="muted">· {r.who}</span></p>)}
-        <p><a class="text-link" href={`mailto:${c.email}`}>{c.email}</a></p>
       </div>
       <iframe class="map" src={map} title="Campus map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>

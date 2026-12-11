@@ -18,11 +18,12 @@ const initials = (name) => name.split(/\s+/).map((w) => w[0]).join('').slice(0, 
               <div class="photo">
                 {p.photo ? <img src={p.photo} alt={p.name} /> : <span>{initials(p.name)}</span>}
               </div>
-              <h3>{p.link ? <a href={p.link}>{p.name}</a> : p.name}</h3>
-              {p.detail && <p class="muted">{p.detail}</p>}
-              {p.background && <p class="muted">{p.background}</p>}
-              {p.interests && <p>{p.interests}</p>}
-              {p.email && <p><a href={`mailto:${p.email}`}>{p.email}</a></p>}
+              <div class="person-info">
+                <h3>{p.link ? <a href={p.link}>{p.name}</a> : p.name}</h3>
+                {p.detail && <p class="muted">{p.detail}</p>}
+                {p.background && <p class="muted">{p.background}</p>}
+                {p.email && <p><a href={`mailto:${p.email}`}>{p.email}</a></p>}
+              </div>
             </li>
           ))}
         </ul>

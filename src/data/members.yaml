@@ -76,30 +76,30 @@ groups:
         interests: AI/ML, LLM
         email: jzg1p5@gmail.com
         photo: /members/jiwon-park.webp
-      - name: Serin Yoo
-        background: Information and Communication Engineering, Myongji University
-        interests: Computer Vision
-        email: wse950@mju.ac.kr
-        photo: ""
       - name: Doyeong Lee
         background: Information and Communication Engineering, Myongji University
         interests: LLM, VLM, Model Compression
         email: dopal0426@gmail.com
         photo: /members/doyeong-lee.webp
 
-# 졸업생과 과거 구성원. 표 형태로 간단히 표시됩니다.
-alumni:
-  - title: M.S. Alumni
+  - title: Alumni
     people:
       - name: Seoyun Park
-        detail: M.S., Mar. 2024 – Feb. 2026
-        interests: NLP, Model Compression
+        detail: M.S. Program (03/2024 ~ 02/2026)
+        background: B.S. Dept. Information and Communication Engineering at Myongji University
         link: https://seoyunpark.notion.site
+        photo: /members/seoyun-park.webp
       - name: Yeeun Ma
-        detail: M.S., Mar. 2024 – Feb. 2026
-        interests: Federated Learning, NLP, Model Compression
-  - title: Past Undergraduate Interns
+        detail: M.S. Program (03/2024 ~ 02/2026)
+        background: B.S. Dept. Information and Communication Engineering at Myongji University
+        photo: /members/yeeun-ma.webp
+
+# 과거 구성원. 표 형태로 간단히 표시됩니다.
+alumni:
+  - title: Past Members
     people:
+      - name: Serin Yoo
+        interests: Computer Vision
       - name: Yushin Lee
         interests: Federated Learning, Model Compression
       - name: Subhin Choe

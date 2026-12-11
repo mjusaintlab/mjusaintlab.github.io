@@ -198,12 +198,16 @@ strong { color: var(--ink); font-weight: 650; }
 .photo span { font-family: var(--display); font-size: 28px; font-weight: 500; color: #a3aec4; letter-spacing: 0.04em; }
 .photo-lg { margin-bottom: 0; align-self: start; }
 
-.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; }
-.people li { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 16px 18px; }
-.people h3 { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 18px; }
+.people li {
+  display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 20px; align-items: center;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px;
+}
+.people .photo { margin-bottom: 0; }
+.people h3 { font-size: 19px; font-weight: 700; margin-bottom: 8px; }
 .people h3 a { text-decoration: none; }
 .people h3 a:hover { color: var(--blue); }
-.people p { font-size: 14px; margin: 0 0 2px; line-height: 1.5; overflow-wrap: anywhere; }
+.people p { font-size: 14px; margin: 0 0 3px; line-height: 1.5; overflow-wrap: anywhere; }
 .people p a { color: var(--blue); text-decoration: none; }
 
 .rows { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
@@ -238,7 +242,8 @@ strong { color: var(--ink); font-weight: 650; }
   .timeline { grid-template-columns: 1fr; row-gap: 2px; }
   .timeline dd { margin-bottom: 10px; }
   .rows li { grid-template-columns: 1fr; gap: 2px; }
-  .people { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .people { grid-template-columns: 1fr; }
+  .people li { grid-template-columns: 104px minmax(0, 1fr); gap: 16px; }
 }
 
 @media (max-width: 560px) {
