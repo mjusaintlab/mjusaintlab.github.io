@@ -3,14 +3,6 @@
 
 - title: Under Review
   items:
-    - authors: Junwoo Bae and Jin-Hyun Ahn
-      title: "CoeF-SFL: Preserving Collaborative Server-Client Learning with Enhanced Communication Efficiency"
-      venue: ICLR 2027 (under review)
-      year: 2026
-    - authors: Myoungjun Kim, Sangwoo Park, Yoseob Han, and Jin-Hyun Ahn
-      title: Adaptive Selection of LoRA Components in Privacy-Preserving Federated Learning
-      venue: ICLR 2027 (under review)
-      year: 2026
     - authors: Yeeun Ma, Myoungjun Kim, Seoyun Park, Dong Ho Kim, Cheolwoo You, and Jin-Hyun Ahn
       title: Personalization based Federated Active Learning for Balancing between Uncertainty and Diversity
       venue: Neural Networks (under review)
@@ -65,6 +57,10 @@
 
 - title: International Conference
   items:
+    - authors: Junwoo Bae and Jin-Hyun Ahn
+      title: "CoeF-SFL: Preserving Collaborative Server-Client Learning with Enhanced Communication Efficiency"
+      venue: ICLR 2027
+      year: 2026
     - authors: Seunghun Yu, Jin-Hyun Ahn, and Joonhyuk Kang
       title: "FedEFC: Federated Learning Using Enhanced Forward Correction Against Noisy Labels"
       venue: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)
