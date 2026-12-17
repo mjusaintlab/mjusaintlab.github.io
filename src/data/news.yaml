@@ -2,6 +2,10 @@
 # tag: Award, Publication, Lab, Grant 중 하나. **굵게** 표시할 부분은 별표 두 개로 감쌉니다.
 
 - date: "2026.12"
+  tag: Publication
+  text: >-
+    “CoeF-SFL: Preserving Collaborative Server-Client Learning with Enhanced Communication Efficiency” published in **ICLR 2027**.
+- date: "2026.12"
   tag: Award
   text: >-
     Yoonji Kim and Sieun Park won the **Bronze Prize** at the 2026 IEEE Seoul Section Student Paper Contest.
